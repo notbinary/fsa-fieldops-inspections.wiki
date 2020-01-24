@@ -7,7 +7,7 @@
 - [Timeline & ceremonies](timeline-and-ceremonies)
 - [Show & tells](show-and-tells)
 - [Retrospectives](retrospectives)
-- [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki#meat-plant-inspections)
+- [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki#field-ops-inspections)
 
 **Discovery**
 
@@ -17,7 +17,7 @@
 - [Learnings and Actions](learnings-and-actions)
 - [Service Assessment](service-assessment)
 
-**Inspection Resourcing Service** 
+**Field Ops Inspection Service** 
 
 * [Definition](service-definition)
 * [Context](service-context)
@@ -30,28 +30,39 @@
 * [Monitoring and Measurement](monitoring-and-measurement)
 * [Security Considerations](security-considerations)
 
-**Statement of Resource**
+**Dairy Hygiene Inspection**
 
-* [Context](sor-context) 
-* [User Needs](sor-user-needs)
-* [User Journey](sor-user-journey) 
-* [Pains and Opportunities](sor-pains-and-opportunities)
-* [Process and Task Flow](sor-process-and-task-flow)
-* [Technology and Data](sor-technology-and-data)
-* [User Stories](sor-user-stories) 
-* [Scorecard](sor-scorecard)
-* [Prototypes](sor-prototypes)
+* [Context](dhi-context) 
+* [User Needs](dhi-user-needs)
+* [User Journey](dhi-user-journey) 
+* [Pains and Opportunities](dhi-pains-and-opportunities)
+* [Process and Task Flow](dhi-process-and-task-flow)
+* [Technology and Data](dhi-technology-and-data)
+* [User Stories](dhi-user-stories) 
+* [Scorecard](dhi-scorecard)
+* [Prototypes](dhi-prototypes)
 
-**Rota**
+**Unnanounced Inspection**
 
-* [Context](rota-context) 
-* [User Needs](rota-user-needs)
-* [User Journey](rota-user-journey) 
-* [Pains and Opportunities](rota-pains-and-opportunities)
-* [Process and Task Flow](rota-process-and-task-flow)
-* [Technology and Data](rota-technology-and-data)
-* [User Stories](rota-user-stories) 
-* [Scorecard](rota-scorecard)
+* [Context](uai-context) 
+* [User Needs](uai-user-needs)
+* [User Journey](uai-user-journey) 
+* [Pains and Opportunities](uai-pains-and-opportunities)
+* [Process and Task Flow](uai-process-and-task-flow)
+* [Technology and Data](uai-technology-and-data)
+* [User Stories](uai-user-stories) 
+* [Scorecard](uai-scorecard)
+
+**Wine Inspection**
+
+* [Context](wine-context) 
+* [User Needs](wine-user-needs)
+* [User Journey](wine-user-journey) 
+* [Pains and Opportunities](wine-pains-and-opportunities)
+* [Process and Task Flow](wine-process-and-task-flow)
+* [Technology and Data](wine-technology-and-data)
+* [User Stories](wine-user-stories) 
+* [Scorecard](wine-scorecard)
 
 **Reference**
 
