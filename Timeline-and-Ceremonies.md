@@ -2,15 +2,15 @@
 
 Stage | Duration | Start | End | Sprint Cycles
 ---|---|---|---|---
-Discovery | 7 weeks | 4 Nov 2019 | 20 Dec 2019 | Weekly
+Discovery | 8 weeks | 27 Jan 2020 | 20 Mar 2020 | Weekly
 
 ## Ceremonies
 
 Ceremony | Day | Time 
 ---|---|---
-Daily stand-up | Weekdays | 9:30am- 9:45am 
+Daily stand-up | Weekdays | 9:15am- 9:30am 
 Show & Tell | Friday | 11am-12pm 
-Sprint Planning | Friday | 9:45am - 10:15am
+Sprint Planning | Friday | 9:30am - 10:00am
 Retrospective | Friday | 1pm-1:45pm 
 
 ## Schedule Routine
