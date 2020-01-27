@@ -1,6 +1,6 @@
 This wiki documents research and [recommendations](recommendations) for [Field Ops Inspection services](definition). 
 
-Findings are based on a [discovery](methodology) project carried out by [Notbinary](team) during [{timeframe}](timeline-and-ceremonies). 
+Findings are based on a [discovery](methodology) project carried out by [Notbinary](team) during [Jan-Mar 2020](timeline-and-ceremonies). 
 
 The discovery [goal](scope) is to more fully understand what the common opportunities are around Field Ops Inspection: 
 * Patterns of user needs
