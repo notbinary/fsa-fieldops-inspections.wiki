@@ -1,8 +1,13 @@
-This wiki documents research and [recommendations](recommendations) for the [**{name of}** service](definition). 
+This wiki documents research and [recommendations](recommendations) for [Field Ops Inspection services](definition). 
 
 Findings are based on a [discovery](methodology) project carried out by [Notbinary](team) during [{timeframe}](timeline-and-ceremonies). 
 
-The discovery [goal](scope) is to more fully understand
+The discovery [goal](scope) is to more fully understand what the common opportunities are around Field Ops Inspection: 
+* Patterns of user needs
+* Articulate end-to-end service blueprint
+* Simplify, standardise, share (tooling)
+* Streamline what’s disjointed to make it work better
+
 
 - 
 
