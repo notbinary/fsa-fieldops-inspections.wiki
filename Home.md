@@ -6,11 +6,11 @@ FSA Field Operations conduct inspections of Meat Plants, Dairy Plants & Vineyard
 
 The discovery [goal](scope) is to more fully understand the:
 - Users and their needs of the services
-- Current business processes being operated and would be impacted by the service
+- Current business processes being operated that would be impacted by the service
 - Existing technology that enables the delivery of the services
 - Underlying data the services run on
 
-This will support an end-to-end service blueprint that identifies common patterns and user needs, as well as opportunities to simplify, standardise and share tooling as we well as streamline areas that are disjointed to run a more effect field operation.
+This will support an end-to-end service blueprint that identifies common patterns and user needs, as well as opportunities to simplify, standardise and share tooling and to streamline areas that are disjointed to run a more effect field operation.
 
 ***
 
