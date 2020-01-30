@@ -2,7 +2,7 @@ This wiki documents research and [recommendations](recommendations) for [Field O
 
 Findings are based on a [discovery](methodology) project carried out by [Notbinary](team) during [Jan-Mar 2020](timeline-and-ceremonies). 
 
-FSA Field Operations conduct inspections of Meat Plants, Dairy Plants & Vineyards. Discovery work has been undertaken across some areas of Meat and Dairy Plant inspections but there is an opportunity to look at all inspection services, as a whole, to look for patterns of user needs.
+FSA Field Operations conduct inspections of Meat Plants, Dairy Plants & Wine premises (vineyards and trade). Discovery work has been undertaken across some areas of Meat and Dairy Plant inspections but there is an opportunity to look at all inspection services, as a whole, to look for patterns of user needs.
 
 The discovery [goal](scope) is to more fully understand the:
 - Users and their needs of the services
