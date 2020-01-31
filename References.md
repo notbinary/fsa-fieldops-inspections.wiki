@@ -4,7 +4,7 @@
 | ------------------------------------------------------------ | ------------------------------------------------------------ | --------- |
 | [Dairy Hygiene Procedures - Manual for Official Controls](https://drive.google.com/open?id=0B6IdcCb61lJ1X0I2dTRRUmp5NGhRa3ZsMDRiMjhWVXFnd1BR) | Internal guidance (Manual for Official Controls) to support dairy inspection operations. <br />Public business guidance is found on the FSA website for [dairy hygiene inspections](https://www.food.gov.uk/business-guidance/dairy-hygiene-inspections) and [raw drinking milk hygiene](https://www.food.gov.uk/business-guidance/raw-drinking-milk-hygiene-guidance), including details for [official controls](https://www.food.gov.uk/business-guidance/raw-cows-drinking-milk#official-controls) frequency and charging. | Field Ops |
 | Unannounced Inspections                                      |                                                              |           |
-| [Wine Operations Procedures](https://drive.google.com/open?id=0B6IdcCb61lJ1U3dXT0kwX19BV2lJbnphdmpxM0NCSU1CdDNr) | Internal guidance (Manual for Official Controls) to support wine inspection operations.  <br />Public [business guidance](https://www.food.gov.uk/business-guidance/industry-specific-advice/wine) is found on the FSA website. | FIeld Ops |
+| [Wine Operations Procedures](https://drive.google.com/open?id=0B6IdcCb61lJ1U3dXT0kwX19BV2lJbnphdmpxM0NCSU1CdDNr) | Internal guidance (Manual for Official Controls) to support wine inspection operations.  <br />Public [business guidance](https://www.food.gov.uk/business-guidance/industry-specific-advice/wine) is found on the FSA website. | Field Ops |
 
 ## Technology & Data
 
