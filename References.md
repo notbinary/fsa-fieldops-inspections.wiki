@@ -15,28 +15,29 @@
 | [FSA **SIR Report** - Final Draft - 1 Jul 2019](https://drive.google.com/open?id=1N9MwWx1v7zqIBwXOJWgyHHseDyQSSH6f) | GDPR assessment of SIR database, including related systems, data tables and entity relationship diagrams | BDO                         |
 | [**FSA IT Services and Applications**](https://drive.google.com/open?id=1a_0gipiak1gfUjSqXU5CpdVZmiZA5xTX) Aug 2019 | Index of FSA applications by service                         | FSA ODD       |
 
-## Revenue & Finance
-| Reference | Notes | Source |
-| --------- | ----- | ------ |
-|           |       |        |
+## Operations
+| Reference                                                    | Notes                                                        | Source        |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------- |
+| [**Field Management Structure (Jul 2019)**](https://drive.google.com/open?id=0B6IdcCb61lJ1RjBha2lQWldzcGpSSzJydjBMVEdaTGxXM0VF) | Staffing list and contact details for Field Ops managers across regions (including UAI Inspectors), plus Wine Inspection Team, CBI, National Leads | Field Ops CBI |
+| [**Glossary & Timesheet Hierarchy** v2](https://drive.google.com/open?id=0B6IdcCb61lJ1SHNBUzhNQ053dXpJSHlzazNfcTFtTllERXZN) | FBO and staffing breakdown, user roles, Field Ops organisation structure, map of areas and clusters | Field Ops CBI |
+| [Operation Assurance SLA and Contract Guide](https://drive.google.com/open?id=19pxVnYnRU-RqLjs03VQK-O5JZTvwckEO) | Delivery basis and expectations for various services that the FSA undertakes or contracts out as part of its official controls remit, as well as on behalf of Other Government Departments. | SLA Team      |
+
+## Related Research & Projects
+| Reference                                                    | Notes                                                        | Source                    |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------- |
+| [Dairy Hygiene Inspection - Mobile](https://drive.google.com/drive/folders/1RapCmMWb_e__64GaWpiKAVigp4iHM9E0) | Replacement of current Anoto/digipen solution with bespoke PowerApps system for capturing dairy inspection results. Due for end of FY 2019-2020. | Field Ops / FSA Digital |
+| [Unannounced Inspections (Exception Reporting)](https://drive.google.com/drive/folders/1mE-iyd9ZLu3IW7DsJF2NPAADWaCxzSQ4) | Transferring key UAI tools onto K2 to provide a single point of access to key resources used for preparing and reporting (by exception) unannounced inspection visits. Trialling with users during Q1 2020. | Field Ops / FSA Digital |
+| [Operational Controls Strategic Review](https://drive.google.com/drive/u/0/folders/1jkqtCNI2bPTP7y7OwLGI4t4rAZwnNiLt) | As-is and vision operating model research analysis. Conducted by Deloitte Oct 2018 to Jan 2019. | FSA Ops Transformation |
+|                                                              |       |                         |
+
 
 ## Reporting
 | Reference | Notes | Source |
 | --------- | ----- | ------ |
 |           |       |        |
+
+## Revenue & Finance
+| Reference | Notes | Source |
+| --------- | ----- | ------ |
 |           |       |        |
-
-## Operations
-| Reference                                                    | Notes                                                        | Source        |
-| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------- |
-| [**Field Management Structure**](https://drive.google.com/open?id=0B6IdcCb61lJ1RjBha2lQWldzcGpSSzJydjBMVEdaTGxXM0VF) | Staffing list and contact details for Field Ops managers across regions (including UAI Inspectors), plus Wine Inspection Team, CBI, National Leads | Field Ops CBI |
-| [**Glossary & Timesheet Hierarchy** v2](https://drive.google.com/open?id=0B6IdcCb61lJ1SHNBUzhNQ053dXpJSHlzazNfcTFtTllERXZN) | FBO and staffing breakdown, user roles, Field Ops organisation structure, map of areas and clusters | Field Ops CBI |
-|                                                              |                                                              |               |
-
-## Related Research & Projects
-| Reference                                                    | Notes                                                        | Source                    |
-| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------- |
-| [Dairy Hygiene Inspection - Mobile](https://drive.google.com/drive/folders/1RapCmMWb_e__64GaWpiKAVigp4iHM9E0) |                                                              | Field Ops / FSA Digital |
-| [Unannounced Inspections (K2)](https://drive.google.com/drive/folders/1mE-iyd9ZLu3IW7DsJF2NPAADWaCxzSQ4) |       | Field Ops / FSA Digital |
-|                                                              |       |                         |
-|                                                              |       |                         |
+|           |       |        |
