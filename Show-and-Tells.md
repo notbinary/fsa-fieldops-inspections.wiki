@@ -8,8 +8,8 @@ Below is an archive of the sessions.
 
 Sprint | Dates | Slides | Video | Weeknotes
 :---:|---|---|---|---
-1 |  | - | - | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-Field-Ops-Inspection-Discovery-9-Sprint-1) 
-2 |  | [Slides](https://drive.google.com/open?id=17EhLqRGO4Rw3eq9a9-lww0yZtli3N-aX8rali4d3XvM) | [Video](https://vimeo.com/389963680) | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-Field-Ops-Inspection-Discovery-9-Sprint-2) 
+1 | 27-31 Jan 2020 | - | - | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-Field-Ops-Inspection-Discovery-9-Sprint-1) 
+2 | 3-7 Feb | [Slides](https://drive.google.com/open?id=17EhLqRGO4Rw3eq9a9-lww0yZtli3N-aX8rali4d3XvM) | [Video](https://vimeo.com/389963680) | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-Field-Ops-Inspection-Discovery-9-Sprint-2) 
 3 |  | [Slides]() | [Video]() | [Weeknotes]() 
 4 |  | [Slides]() | [Video]() | [Weeknotes]() 
 5 |  | [Slides]() | [Video]() | [Weeknotes]() 
