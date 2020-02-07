@@ -4,7 +4,7 @@
 
 ## Actions
 
-- [ ] JG: Earlier access to Show & Tell decks. 
+- [x] JG: Earlier access to Show & Tell decks. 
   - Intention is to release placeholder for following week after Show & Tell
 
 ## To improve 
