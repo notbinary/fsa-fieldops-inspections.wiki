@@ -1,6 +1,6 @@
 We'd like to share our progress and to hear your feedback and suggestions as we go through the Discovery process. 
 
-Tune in on **Fridays** at **11am-12pm**: [weblink](). 
+Tune in on **Fridays** at **11am-12pm**: [weblink](https://meet.google.com/hcx-hoto-hyb). 
 
 Anyone involved with or who uses the meat plant inspections service or data is welcome to join the video call.  
 
@@ -8,8 +8,8 @@ Below is an archive of the sessions.
 
 Sprint | Dates | Slides | Video | Weeknotes
 :---:|---|---|---|---
-1 |  | [Slides]() | [Video]() | [Weeknotes]() 
-2 |  | [Slides]() | [Video]() | [Weeknotes]() 
+1 |  | - | - | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-Field-Ops-Inspection-Discovery-9-Sprint-1) 
+2 |  | [Slides](https://drive.google.com/open?id=17EhLqRGO4Rw3eq9a9-lww0yZtli3N-aX8rali4d3XvM) | [Video](https://vimeo.com/389963680) | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-Field-Ops-Inspection-Discovery-9-Sprint-2) 
 3 |  | [Slides]() | [Video]() | [Weeknotes]() 
 4 |  | [Slides]() | [Video]() | [Weeknotes]() 
 5 |  | [Slides]() | [Video]() | [Weeknotes]() 
