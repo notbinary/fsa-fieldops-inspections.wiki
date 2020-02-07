@@ -13,4 +13,5 @@ Sprint | [Dates](https://github.com/notbinary/fsa-fieldops-inspections/wiki/time
 3 |  | [Slides]() | [Video]() | [Weeknotes]() 
 4 |  | [Slides]() | [Video]() | [Weeknotes]() 
 5 |  | [Slides]() | [Video]() | [Weeknotes]() 
+6 |  | [Slides]() | [Video]() | [Weeknotes]() 
 Final |  | [Slides]() | [Video]() | [Weeknotes]() 
