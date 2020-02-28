@@ -9,9 +9,9 @@ Discovery | 8 weeks | 27 Jan 2020 | 20 Mar 2020 | Weekly
 Ceremony | Day | Time 
 ---|---|---
 Daily stand-up | Weekdays | 9:15am- 9:30am 
-Show & Tell | Friday | 11am-12pm 
 Sprint Planning | Friday | 9:30am - 10:00am
-Retrospective | Friday | 1pm-1:45pm 
+[Show & Tell](Show-and-Tells.md) | Friday | 11am-12pm 
+[Retrospective](Retrospectives.md) | Friday | 1pm-1:45pm 
 
 ## Schedule Routine
 
