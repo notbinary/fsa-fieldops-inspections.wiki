@@ -11,10 +11,11 @@
 
 | Reference                                                    | Notes                                                        | Source                      |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | --------------------------- |
-| [FSA **Data Ecosystem**](https://drive.google.com/open?id=1OLtHfuStjztTF20mlDuy7TEDCwP_MYml) Aug 2019 | Visualisation of user, service, process, application, publication, report, microservice and dataset connections | FSA Data Team |
+| [FSA **Data Ecosystem**](https://drive.google.com/open?id=1OLtHfuStjztTF20mlDuy7TEDCwP_MYml) Aug 2019 | Visualisation of user, service, process, application, publication, report, microservice and dataset connections | FSA ODD |
 | [**SIR Flow**](https://drive.google.com/open?id=1x1qFhLXotn2AKtMoOCwrlG4p-bIwK0-I) | Visualisation of applications and platforms relating to the Single Infomation Repository | FSA ODD       |
 | [FSA **SIR Report** - Final Draft - 1 Jul 2019](https://drive.google.com/open?id=1N9MwWx1v7zqIBwXOJWgyHHseDyQSSH6f) | GDPR assessment of SIR database, including related systems, data tables and entity relationship diagrams | BDO                         |
 | [**FSA IT Services and Applications**](https://drive.google.com/open?id=1a_0gipiak1gfUjSqXU5CpdVZmiZA5xTX) Aug 2019 | Index of FSA applications by service                         | FSA ODD       |
+| [FSA Data Entities and Patterns](https://foodstandardsagency.github.io/enterprise-data-models/) | Entity models and reference links for various concepts, including [Competent Authority](https://foodstandardsagency.github.io/enterprise-data-models/entities/competent-authority.html), [Scheme](https://foodstandardsagency.github.io/enterprise-data-models/entities/scheme.html), [Enforcement](https://foodstandardsagency.github.io/enterprise-data-models/entities/enforcement.html) and [Intervention](https://foodstandardsagency.github.io/enterprise-data-models/entities/intervention.html). | FSA ODD |
 
 ## Operations
 | Reference                                                    | Notes                                                        | Source        |
