@@ -37,6 +37,7 @@ repeatability of a format - knowing what we're looking for & doing having built 
 
 ## Action items
 
-- [ ] Run with the given straw man. Leverage incumbent mental models, and use the discovery research to test and validate/invalidate them.
+- Run with the given straw man. Leverage incumbent mental models, and use the discovery research to test and validate/invalidate them.
+
 - [ ] JG: remind former participants that next week is draft synthesed s&t
 - [ ] MD: Get us all a gig
