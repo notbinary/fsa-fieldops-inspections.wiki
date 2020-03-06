@@ -13,5 +13,5 @@ Sprint | [Dates](https://github.com/notbinary/fsa-fieldops-inspections/wiki/time
 3 | 10-14 Feb | [Slides](https://drive.google.com/open?id=1TIYlMVhG92YjLR5XRWRkKtmFX1TDfK2CMsIAarFQyXw) | [Video](https://vimeo.com/391471452) | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-Field-Ops-Inspection-Discovery-9-Sprint-3) 
 4 | 17-21 Feb | [Slides](https://drive.google.com/open?id=1cOOmbp_3KN4ATtjEeL6uQhbfkYUtVxF92xbpIlQQMtc) | [Video](https://vimeo.com/392954117) | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-Field-Ops-Inspection-Discovery-9-Sprint-4) 
 5 | 24-28 Feb | [Slides](https://docs.google.com/presentation/d/1O6CgC5XKV_dgKhVflzVDN54OJPJKpUmbeX9TLPV0iNU/edit?usp=sharing) | [Video](https://vimeo.com/394440777) | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-Field-Ops-Inspection-Discovery-9-Sprint-5) 
-6 | 2-6 Mar | [Slides]() | [Video]() | [Weeknotes]() 
+6 | 2-6 Mar | [Slides](https://drive.google.com/open?id=1eJn8HmJ_31LSSLEfyAJWYa221pnHbSSKV7NAzme9_cU) | [Video]() | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-Field-Ops-Inspection-Discovery-9-Sprint-6) 
 Final | 9-20 Mar | [Slides]() | [Video]() | [Weeknotes]() 
