@@ -1,4 +1,4 @@
-[Themes](Themes.md)
+[Themes](Themes)
 
 Opportunities are presented below for each of the key inspection lifecycle stages. They are based on the following actions:
 
