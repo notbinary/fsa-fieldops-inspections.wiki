@@ -42,7 +42,7 @@
 * [Scorecard](dhi-scorecard)
 * [Prototypes](dhi-prototypes)
 
-**Unnanounced Inspection**
+**Unannounced Inspection**
 
 * [Context](uai-context) 
 * [User Needs](uai-user-needs)
@@ -68,8 +68,6 @@
 
 - [Background Documents](references)
 - [User Research](user-research)
-- [Prototyping](prototyping)
-- [Data API sketches](reference-data-apis)
 - [Glossary](glossary)
 - [Outputs](outputs)
 

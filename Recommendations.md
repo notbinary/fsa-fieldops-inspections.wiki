@@ -5,42 +5,42 @@ These recommendations should be considered in light of the approaches set out by
 
 ## Recommendation 1
 
-- ***Headline action***
+***Headline action***
 
-  1. Action
-  2. Acion
+1. Action
+2. Action
 
-  ### Goals 
+### Goals 
 
-  *"Headline goal* 
+*"Headline goal"* 
 
-  * Note 
+* Note 
 
-  * Note
+* Note
 
-  ### Constraints 
+### Constraints 
 
-  * Constraint
+* Constraint
 
-  * Constraint
+* Constraint
 
-  ### Priorities
+### Priorities
 
-  **First action** to 
+**First action** to 
 
-  * objective
-  * objective
+* objective
+* objective
 
 ## Recommendation 2
 
 ***Headline action***
 
 1. Action
-2. Acion
+2. Action
 
 ### Goals 
 
-*"Headline goal* 
+*"Headline goal"*
 
 * Note 
 
@@ -64,11 +64,11 @@ These recommendations should be considered in light of the approaches set out by
 ***Headline action***
 
 1. Action
-2. Acion
+2. Action
 
 ### Goals 
 
-*"Headline goal* 
+*"Headline goal"* 
 
 * Note 
 
