@@ -1,4 +1,4 @@
-[Opportunities](Opportunities.md)
+[Opportunities](Opportunities)
 
 ### Service capable
 
