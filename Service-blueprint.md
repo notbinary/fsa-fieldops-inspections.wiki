@@ -36,7 +36,7 @@ The user journey stages are a more granular set of activities than the service v
 
 ## Service enabling components
 
-Service enabling components are the factors that determine how Field Operations Inspections are delivered. They start with the 'jobs to be done', the key tasks that are completed to deliver a process and the overall service. Each job is enabled by one or more of the service enabling components which include people, governance and documentation, and information and technology.
+Service enabling components are the factors that determine how Field Operations Inspections are delivered. They start with the **jobs to be done**, the key tasks that are completed to deliver a process and the overall service. Each job is enabled by one or more of the service enabling components which include people, governance and documentation, and information and technology.
 
 The service blueprint shows the dependencies between these components. These are the factors that should be considered when designing processes, tools and systems to support Field Ops Inspections. The blueprint also shows other considerations, such as required timescales and business or practical constraints. 
 
