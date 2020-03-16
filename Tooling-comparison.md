@@ -1,9 +1,9 @@
-Full tooling comparison.
-
-This full tooling comparison table shows the comparison of tools across each of the three areas of inspections. Each row contains a comparable tool used to accomplish the same task. 
+This is a full tooling comparison for inspections. It compares across the three areas of inspection, showing shows the comparison of tools across each of the three areas of inspections. Each row contains a comparable tool used to accomplish the same task. Similarities are shown in the bold and italicised cells. We have discovered a common pattern in the tasks and steps involved across each of the three inspection services.
 
 A spreadsheet version can be found on the [Google Drive](https://drive.google.com/open?id=16U8JynwU5er5o9Mx0qASY2Vy305L8GFmasXK-xcyJfY)
-*** How to use
+
+** How to use
+
 The "Stage of inspection" column is the high level inspection process. These can be found throughout the [user journeys](../user-journeys-comparison) and the [service blueprint](../service-blueprint) and are made up of:
 1. Plan
 2. Schedule
