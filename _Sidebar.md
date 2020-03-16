@@ -23,6 +23,7 @@
 * [Definition](service-definition)
 * [Context](service-context)
 * [Users and Stakeholders](users-and-stakeholders)
+* [User Journeys Comparison] (user-journeys-comparison)
 * [Service Blueprint](service-blueprint) 
 * [Timeline](service-timeline)
 * [Volumes and Metrics](volumes-and-metrics)
