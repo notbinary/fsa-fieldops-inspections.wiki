@@ -24,7 +24,7 @@ Meat hygiene policy is owned and defined by the FSA.
 
 Meat Plant Inspections are carried out at approximately **900 Food Business Operator** (FBO) establishments across England & Wales by approximately **450 permanent** and **350 contract inspectors and veterinarians**.
 
-The FBOs are distributed across 12 operational areas in England and Wales, each with an area manager, and 33 FSA clusters, each with an Inspection Team Leader (ITL). A cluster may cover any number of FBOs depending on size and scale of the plants and complexity of their operations.
+The FBOs are distributed across 12 operational areas in England and Wales, each with an area manager, and 33 clusters, each with an Inspection Team Leader (ITL). A cluster may cover any number of FBOs depending on size and scale of the plants and complexity of their operations.
 
 **Note.** In Northern Ireland, officials from the Department of Agriculture, Environment and Rural Affairs (DAERA) carry out meat hygiene official controls in approved establishments on behalf of the FSA.
 
