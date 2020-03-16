@@ -23,7 +23,8 @@
 * [Definition](service-definition)
 * [Context](service-context)
 * [Users and Stakeholders](users-and-stakeholders)
-* [User Journeys Comparison] (user-journeys-comparison)
+* [User Journeys Comparison](user-journeys-comparison)
+* [Tooling comparison](Tooling-comparison)
 * [Service Blueprint](service-blueprint) 
 * [Timeline](service-timeline)
 * [Volumes and Metrics](volumes-and-metrics)
@@ -38,7 +39,6 @@
 * [User Needs](dhi-user-needs)
 * [User Journey,
  Needs, Pain Points & Opportunities](dhi-user-journey-needs-pain-opportunities) 
-* [Tooling comparison](Tooling-comparison)
 * [Pains and Opportunities](dhi-pains-and-opportunities)
 * [Process and Task Flow](dhi-process-and-task-flow)
 * [Technology and Data](dhi-technology-and-data)
