@@ -73,7 +73,7 @@ Wine inspections are delivered by:
 
 Field Operations inspections enable the FSA to deliver on its core remit: to ensure that the food people buy and eat is safe and what it says it is.
  
-The FSA strategic plan for 2015-202O set out proposed approaches to ensure that consumers are consistently protected, informed and empowered.
+The FSA strategic plan for 2015-2020 set out proposed approaches to ensure that consumers are consistently protected, informed and empowered.
 
 * Using science, evidence and information both to tackle the challenges of today, and to identify and contribute to addressing emerging risks for the future
 * Using legislative and non-legislative tools highly effectively to protect consumer interests and deliver consumer benefits – influencing business behaviour in the interests of consumers being genuinely open and engaging, finding ways to empower consumers both in our policy making and delivery, and in their relationship with the food industry.
