@@ -9,17 +9,10 @@ Dairy hygiene inspections are conducted unannounced at approximately 8,500 dairy
 Dairy farms are inspected on a complex frequency cycle of 10 year, two year or six month inspections, dependent on the primary product, the leading inspection body, the outcome of previous inspections and the status of any current enforcements.
 
 FSA dairy inspections are organised across nine areas across England and Wales and inspections are delivered by:
-9 x Full-time Dairy Hygiene Inspectors (allocated to time critical and/or high risk cases)
-25 x Part-time Dairy Hygiene Inspectors (backfilled using Meat Hygiene Inspectors as required)
 
+* 9 x Full-time Dairy Hygiene Inspectors (allocated to time critical and/or high risk cases)
+* 25 x Part-time Dairy Hygiene Inspectors (backfilled using Meat Hygiene Inspectors as required)
 
-KPIs cover percentage of farms on each inspection frequency to be inspected per year:
-
-10% of farms on 10 year inspection cycle
-
-50% of farms on 2 year inspection cycle
-
-100% of farms on 6 month inspection cycle
 
 ## Meat
 
@@ -36,14 +29,14 @@ In addition to the ongoing meat hygiene and veterinary inspections at meat plant
 UAI part of Field Operations and is organised across three regions (North, East, and Wales & West). There are approximately: 800 standalone cutting plants; and 400 co-located cutting plants.
 
 Unannounced inspections are delivered by:
-3 x Full-time UAI Leads
-Part-time UAI inspectors (Meat Hygiene Inspectors released by Inspection Team Leads from routine meat hygiene roles).
+* 3 x Full-time UAI Leads
+* Part-time UAI inspectors (Meat Hygiene Inspectors released by Inspection Team Leads from routine meat hygiene roles).
 
 The schedule of unannounced inspections is closely intertwined with meat plant audits. Meat plant audits are conducted by the Audit team which is part of Operations Assurance. The outcome from an audit drives the frequency and nature of UAI visits although the two sets of reports are separate and distinct.
 
 Audits are delivered by:
-1 x Audit Lead
-3 x Full-time Auditors (one per area)
+* 1 x Audit Lead
+* 3 x Full-time Auditors (one per area)
 
 
 ## Wine  
@@ -59,10 +52,10 @@ There are approximately 700 FBOs categorised as vineyards (including 169 wine-pr
 Establishments covered include vineyards and wineries; bottling plants; importers; and bonding warehouses.
 
 Wine inspections are delivered by:
-1 x Wine Inspection Lead
-5 x Full-time inspectors
-1 x Part-time inspector
-5 x assistants supporting low-risk inspections on a part-time or career enhancement basis.
+* 1 x Wine Inspection Lead
+* 5 x Full-time inspectors
+* 1 x Part-time inspector
+* 5 x assistants supporting low-risk inspections on a part-time or career enhancement basis.
 
 
 ## Governance overview
