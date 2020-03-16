@@ -6,7 +6,11 @@ This blueprint gives an end-to-end view of everything that should be considered 
 
 The blueprint addresses a service-level view; the user-level experience is addressed elsewhere in [user segments](user-needs#user-segments), [personas](personas), and [user stories](user-stories).
 
-- [ ] Insert service blueprint image (Service Lead)
+The blueprint for Field Operations Inspections is split into three sections, each with a consistent layout:
+
+- [ ] Insert Service Blueprint - Dairy image (Service Lead)
+- [ ] Insert Service Blueprint - Meat image (Service Lead)
+- [ ] Insert Service Blueprint - Wine image (Service Lead)
 
 The blueprint shows three key elements to consider when putting together Field Ops Inspections as a service: service value chain; user journey stages; and service enabling components.
 
