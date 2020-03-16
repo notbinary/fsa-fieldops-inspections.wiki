@@ -10,6 +10,9 @@ The stage of inspection is the high level inspection process. These can be found
 5. Report
 - Additionally operations which sits alongside of the inspection process by a user
 
+The "Job to be done" column holds the steps within each stage. E.g. during the **schedule** stage, the user will assign an inspection to themselves, check for any nearby FBOs and carry out some form of route planning. All of these granualar steps are common across all three types of inspection.
+
+
 
 | Stage of inspection | Job to be done              | Dairy                                         | UAI                                                      | Wine                                                     |
 |---------------------|-----------------------------|-----------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|
