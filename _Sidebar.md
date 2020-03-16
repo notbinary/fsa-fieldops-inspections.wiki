@@ -35,7 +35,8 @@
 
 * [Context](dhi-context) 
 * [User Needs](dhi-user-needs)
-* [User Journey](dhi-user-journey) 
+* [User Journey,
+ Needs, Pain Points & Opportunities](dhi-user-journey-needs-pain-opportunities) 
 * [Pains and Opportunities](dhi-pains-and-opportunities)
 * [Process and Task Flow](dhi-process-and-task-flow)
 * [Technology and Data](dhi-technology-and-data)
