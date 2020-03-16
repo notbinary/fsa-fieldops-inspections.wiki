@@ -26,7 +26,7 @@ Meat Plant Inspections are carried out at approximately **900 Food Business Oper
 
 The FBOs are distributed across 12 operational areas in England and Wales, each with an area manager, and 33 FSA clusters, each with an Inspection Team Leader (ITL). A cluster may cover any number of FBOs depending on size and scale of the plants and complexity of their operations.
 
-Note. In Northern Ireland, officials from the Department of Agriculture, Environment and Rural Affairs (DAERA) carry out meat hygiene official controls in approved establishments on behalf of the FSA.
+**Note.** In Northern Ireland, officials from the Department of Agriculture, Environment and Rural Affairs (DAERA) carry out meat hygiene official controls in approved establishments on behalf of the FSA.
 
 ### Unannounced inspections and audits
 
@@ -44,7 +44,7 @@ Audits are delivered by:
 * 1 x Audit Lead
 * 3 x Full-time Auditors (one per area)
 
-**Note.**The scope of this discovery includes UAI and Audit; it excludes ongoing meat hygiene inspection.
+**Note.** The scope of this discovery includes UAI and Audit; it excludes ongoing meat hygiene inspection.
 
 ## Wine  
 
