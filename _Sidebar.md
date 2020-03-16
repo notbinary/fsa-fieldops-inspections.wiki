@@ -25,6 +25,7 @@
 * [Users and Stakeholders](users-and-stakeholders)
 * [User Journeys Comparison](user-journeys-comparison)
 * [Tooling comparison](Tooling-comparison)
+* [Information flow](Information-flow)
 * [Service Blueprint](service-blueprint) 
 * [Timeline](service-timeline)
 * [Volumes and Metrics](volumes-and-metrics)
