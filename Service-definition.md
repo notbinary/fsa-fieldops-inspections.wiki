@@ -3,7 +3,8 @@
 - [ ] Summary of why the service exists, who is involved and where it fits into organisational activity. (Service Lead)
 
 ## Mission
-- [ ] Elaboate what the service enables, key goal, and principal challenge. (Service Lead)
+- Field Operations Inspections enables the FSA to deliver on its remit
+[ ] Elaboate what the service enables, key goal, and principal challenge. (Service Lead)
 
 ## Vision
 - [ ] Elaborate the strategic goal for how the service is expected to operate. (Service Lead)
