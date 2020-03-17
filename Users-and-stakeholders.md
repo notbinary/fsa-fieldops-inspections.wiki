@@ -26,7 +26,7 @@ The user segments identified for this discovery cover the roles and/or teams inv
 
 * Full time inspectors
 * Part time / assistant inspectors 
-* This week * Field Veterinary Coordinators (UAI only)
+* Field Veterinary Coordinators (UAI only)
 * Inspection Team Leads
 
 ### Additional User Segments 
