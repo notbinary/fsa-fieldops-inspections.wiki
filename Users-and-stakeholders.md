@@ -18,10 +18,10 @@ INSERT TABLE
 **Internal stakeholders**
 
 | Stakeholder 	| Role 	| Influence / Objective 	|
-|------------------------------------	|--------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------	|
-| Inspection Team Lead 	| Manages a cluster of meat plants. 	| Oversees the allocation of MHIs.<br>Releases MHIs for other inspection work.<br>Ensures inspection resource requirements are managed. 	|
-| Meat Hygiene Inspector 	| Conducts meat hygiene inspections. 	| Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
-| Contract Meat Hygiene Inspector 	| Conducts meat hygiene inspections. 	| Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
+|------------------------------------	|-------------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------	|
+| Inspection Team Lead 	| Manages a cluster of meat plants.<br>Manages MHIs within cluster. 	| Oversees the allocation of MHIs.<br>Releases MHIs for other inspection work.<br>Ensures inspection resource requirements are managed. 	|
+| Meat Hygiene Inspector 	| Conducts meat hygiene inspections.<br>Can be part-time UAI inspector. 	| Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
+| Contract Meat Hygiene Inspector 	| Conducts meat hygiene inspections.<br>Can be part-time UAI inspector.<br>Can be part-time dairy inspector (April 2020). 	| Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
 | Official Veterinarian 	| Provides veterinary oversight.<br>Conducts some meat hygiene audit work. 	| Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
 | Field Veterinary Lead 	| Manages veterinary expert team. 	| Provides technical leadership and guidance.<br>Ensures official vets are supported in the field.<br>Supports the FSA relationship with industry. 	|
 | Field Veterinary Coordinator 	| Schedules unannounced inspections. 	| Oversees the allocation of UAIs.<br>Ensures inspection resource requirements are managed. 	|
