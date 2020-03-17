@@ -32,7 +32,8 @@ Continuous improvement is hampered by a general lack of broader service design a
 
 ## Future ways of working
 Continuous improvement could be enabled by:
-* Taking a service-design approach to defining the broad structure of Field Operations and its objectives.
+* Taking a service-design approach to defining the broad structure of Field Operations and its objectives across Dairy, Meat and Wine inspections. Look for commonalities before understanding differences.
 * Process mapping the tasks involved in inspection to fully understand and visualise dependencies and create a sense of workflow rather than standalone activities.
 * Use workflow to prioritise pinch points in the process and/or validate pain points experienced by inspection teams in the field and stakeholders in the wider organisation.
-* Target key users and stakeholders to drive and champion initiatives on a continual basis, working to more agile principles and tackling fixes incrementally.
+* Use process and workflow to highlight manual vs technology-supported tasks. 
+* Target process and/or technology improvements using key users and stakeholders to drive and champion initiatives on a continual basis, working to more agile principles and tackling fixes incrementally.
