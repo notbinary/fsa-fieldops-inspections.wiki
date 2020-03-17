@@ -3,12 +3,12 @@
 | ------- | --------------- | ----- |
 | ABP | Animal By-Product |  |
 | ACC | Aerobic Colony Count |  |
-| AO| Authorised Officer |Person (of grade OV, FVL, FVC or MHI) authorised to undertake UAIs to cutting plants under the direction of the relevant FVL (MOC 3.7.1). Different role grades are permitted to inspect different establishments, as per MOC 3.7.5.|
+| AO| Auxiliary Officer | Person (of grade OV, FVL, FVC or MHI) authorised to undertake UAIs to cutting plants under the direction of the relevant [FVL](#fvc) (MOC 3.7.1). Different role grades are permitted to inspect different establishments, as per MOC 3.7.5.|
 | APHA | Animal and Plant Health Agency |Issues approvals for recipients of ABPs.|
 | AVM | Area Veterinary Manager **TBC** |Reference: MOC 3.7.10|
 | CAR | Corrective Action Required | See entry [below.](#car) |
 | CCP | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
-| Chronos | | System for adding and updating FBO contraventions (used across all inspection and audit services). See [usage guidelines](https://drive.google.com/open?id=0B5q91glaCaJeU3ZiTmk3dnl6MVdYUHc5cDVBallkYm5GSkQ4) for UAI inspectors. |
+| Chronos | Enforcement logging system | System for adding and updating FBO contraventions (used across all inspection and audit services). Built using the K2 platform. See [usage guidelines](https://drive.google.com/open?id=0B5q91glaCaJeU3ZiTmk3dnl6MVdYUHc5cDVBallkYm5GSkQ4) for UAI inspectors. |
 | CLS | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
 | DH# | Diary Hygiene artefact | DH1:<br />DH2:<br />DH3:<br />DH10: |
 | EAF | Extended Audit Frequency | Extended period granted to FBOs who consistently audit well, reducing visit frequency.  Reference: MOC 5.3.3. |
@@ -16,7 +16,7 @@
 | Enforcement |  |  |
 | EO | Executive Officer  |Typically MHI |
 | FBO | Food Business Operator||
-| FVC | Field Veterinary Coordinator||
+| <a name="fvc">FVC</a> | Field Veterinary Coordinator||
 | FVL | Field Veterinary Leader||
 | GCP | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
 | GHE | Game Handling Establishment |  |
