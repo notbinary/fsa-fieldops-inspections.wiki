@@ -8,8 +8,13 @@ The blueprint addresses a service-level view; the user-level experience is addre
 
 The blueprint for Field Operations Inspections is split into three sections, each with a consistent layout:
 
+### Dairy Hygiene
 - [ ] Insert Service Blueprint - Dairy image (Service Lead)
+
+### Meat Hygiene (UAI and Audit)
 - [ ] Insert Service Blueprint - Meat image (Service Lead)
+
+### Wine Standards
 - [ ] Insert Service Blueprint - Wine image (Service Lead)
 
 The blueprint shows three key elements to consider when putting together Field Ops Inspections as a service: service value chain; user journey stages; and service enabling components.
