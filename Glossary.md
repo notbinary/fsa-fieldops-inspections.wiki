@@ -49,7 +49,7 @@
 | RCP | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
 | RMOP | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
 | RTE | |  |
-| SDP | Service Delivery Partner |  |
+| <a name="sdp">SDP</a> | Service Delivery Partner |  |
 | SEO | Senior Executive Officer | Typically Area Managers|
 | TSE | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
 | UAI | Unannounced Inspection |FSA internal process to supplement and add value to the formal FBO audit. Reference [MOC](#moc) 3.7.2|
