@@ -1,5 +1,9 @@
 ## Overview of service volume and metrics
 
+The following subsections summarise: the size of each inspection team and the numbers of food business operators that are in scope; and indicate any key performance indicators that could be used for measuring service levels.
+
+***
+
 ### Dairy
 
 **Volumes**
@@ -19,6 +23,10 @@ Metric        | Data           | KPI  |
 | Number of inspections| Farms inspected per year | 50% of farms on 2yr cycle
 | Number of inspections| Farms inspected per year | 100% of farms on 6mth cycle
 | Number of raw cows drinking milk sampling visits| Quarterly sampling cycle| 100% of raw drinking milk farms.
+
+
+***
+
 
 ### Meat
 **Volumes**
@@ -41,6 +49,8 @@ Metric        | Data           | Statistic  |
 Metric        | Data           | KPI  | 
 | :--------- |:-------------------|:------------------------:|
 | Number of inspections| Plants inspected per year | KPIs for UAI are being defined.
+
+***
 
 ### Wine
 
