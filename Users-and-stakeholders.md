@@ -25,7 +25,10 @@ The user segments identified for this discovery cover the roles and/or teams inv
 ### Principal User Segments
 
 * Full time inspectors
+* Part time / assistant inspectors 
+* This week * Field Veterinary Coordinators (UAI only)
 * Inspection Team Leads
 
 ### Additional User Segments 
 
+*list here EDIT
