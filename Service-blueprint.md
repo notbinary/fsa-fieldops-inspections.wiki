@@ -8,11 +8,15 @@ The blueprint addresses a service-level view; the user-level experience is addre
 
 The blueprint for Field Operations Inspections is split into three sections, each with a consistent layout (see [below](#blueprint-images) for visuals):
 
-* **Dairy** Hygiene ([pdf](uploads/pdf/20200312_blueprint_dairy.pdf) | [Google Drive](https://drive.google.com/open?id=1Z8RTAyLj8FyxWBM5sTa4shzFb5eVtU-M))
-* **Meat** Hygiene (UAI and Audit)  ([pdf](uploads/pdf/20200312_blueprint_dairy.pdf) | [Google Drive](https://drive.google.com/open?id=1ECU1zbA1z-T9JgegO1d8RWYPR5A1x-wo))
-* **Wine** Standards  ([pdf](uploads/pdf/20200312_blueprint_dairy.pdf) | [Google Drive](https://drive.google.com/open?id=1yu1A3ke_Z2m9MSrtc-smXkX1xpVOpktm))
+* **Dairy Hygiene** ([pdf](uploads/pdf/20200312_blueprint_dairy.pdf) | [Google Drive](https://drive.google.com/open?id=1Z8RTAyLj8FyxWBM5sTa4shzFb5eVtU-M))
 
-The **consolidated blueprint** is available in Google Sheets format: https://drive.google.com/open?id=1OslSNPH1nC7HE3IPYpeHy9ZUc4U4oVUPOsUSt_Q5yvc
+* **Meat Hygiene** (UAI and Audit)  ([pdf](uploads/pdf/20200312_blueprint_dairy.pdf) | [Google Drive](https://drive.google.com/open?id=1ECU1zbA1z-T9JgegO1d8RWYPR5A1x-wo))
+
+* **Wine Standards**  ([pdf](uploads/pdf/20200312_blueprint_dairy.pdf) | [Google Drive](https://drive.google.com/open?id=1yu1A3ke_Z2m9MSrtc-smXkX1xpVOpktm))
+
+The **consolidated blueprint** is available in Google Sheets format:
+
+https://drive.google.com/open?id=1OslSNPH1nC7HE3IPYpeHy9ZUc4U4oVUPOsUSt_Q5yvc
 
 The blueprint shows three key elements to consider when putting together Field Ops Inspections as a service: service value chain; user journey stages; and service enabling components.
 
