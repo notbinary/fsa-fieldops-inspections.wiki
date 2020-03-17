@@ -57,7 +57,7 @@ This means we can cross-reference factors across the lifecycle of the service an
 
 
 
-## <a name="blueprint-images">Blueprint Images</a>
+## <a name="blueprint-images">Blueprint images</a>
 
 Select an image to download a zoomable PDF. 
 
