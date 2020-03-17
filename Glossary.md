@@ -4,11 +4,12 @@
 | ABP | Animal By-Product |  |
 | ACC | Aerobic Colony Count |  |
 | AO| Authorised Officer |Person (of grade OV, FVL, FVC or MHI) authorised to undertake UAIs to cutting plants under the direction of the relevant [FVL](#fvl) ([MOC](#moc) 3.7.1). Different role grades are permitted to inspect different establishments, as per [MOC](#moc) 3.7.5.|
+| AO| Auxiliary Officer | Person (of grade OV, FVL, FVC or MHI) authorised to undertake UAIs to cutting plants under the direction of the relevant [FVL](#fvc) (MOC 3.7.1). Different role grades are permitted to inspect different establishments, as per MOC 3.7.5.|
 | APHA | Animal and Plant Health Agency |Issues approvals for recipients of ABPs.|
 | AVM | Area Veterinary Manager **TBC** |Reference: MOC 3.7.10|
 | CAR | Corrective Action Required | See entry [below.](#car) |
 | CCP | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
-| Chronos | | System for adding and updating FBO contraventions (used across all inspection and audit services). See [usage guidelines](https://drive.google.com/open?id=0B5q91glaCaJeU3ZiTmk3dnl6MVdYUHc5cDVBallkYm5GSkQ4) for UAI inspectors. |
+| Chronos | Enforcement logging system | System for adding and updating FBO contraventions (used across all inspection and audit services). Built using the K2 platform. See [usage guidelines](https://drive.google.com/open?id=0B5q91glaCaJeU3ZiTmk3dnl6MVdYUHc5cDVBallkYm5GSkQ4) for UAI inspectors. |
 | CLS | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
 | DH# | Diary Hygiene artefact | DH1:<br />DH2:<br />DH3:<br />DH10: |
 | EAF | Extended Audit Frequency | Extended period granted to FBOs who consistently audit well, reducing visit frequency.  Reference: MOC 5.3.3. |
@@ -18,6 +19,10 @@
 | <a name="fbo">FBO</a> | Food Business Operator|In the context of inspections, an organisation that runs a business that is subject to [Official Controls](#official-controls) undertaken by the Food Standards Agency.|
 | FVC | Field Veterinary Coordinator||
 | <a name="fvl">FVL</a> | Field Veterinary Leader||
+| EO | Executive Officer  |Typically MHI |
+| FBO | Food Business Operator||
+| <a name="fvc">FVC</a> | Field Veterinary Coordinator||
+| FVL | Field Veterinary Leader||
 | GCP | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
 | GHE | Game Handling Establishment |  |
 | HACCP | |  |
@@ -33,6 +38,7 @@
 | NC | Non-Compliance | Minor, Major or Critical failure of FBO to comply with requirements for approved activities. |
 | NFCU | National Food Crime Unit | Intelligence sharing with FSA |
 | <a href="official-controls">Official Controls</a> | Audit or inspection tasks | Defined within EU law (EC) 625/2017 Recital 4, Article 9, Section I, Chapter II. . Reference: [MOC](#moc) 3.7.2. |
+| Official Controls | Audit or inspection tasks | The checks and measures designed to assure food safety. Defined within EU law (EC) 625/2017 Recital 4, Article 9, Section I, Chapter II. . Reference: MOC 3.7.2. |
 | OTM | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
 | OV |  ||
 | PAC | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
