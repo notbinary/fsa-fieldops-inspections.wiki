@@ -10,6 +10,7 @@ Metric        | Data           | Statistic  |
 | Number of part-time dairy hygiene inspectors| - | 25
 | Number of dairy farms| 10yr, 2yr or 6mth inspection cycle | approx. 8,500
 
+
 **Key Performance Indicators**
 
 Metric        | Data           | KPI  | 
@@ -34,6 +35,7 @@ Metric        | Data           | Statistic  |
 | Number of meat plants| Standalone cutting plants | 800
 | Number of inspections| Co-located cutting plants | 400
 
+
 **Key Performance Indicators**
 
 Metric        | Data           | KPI  | 
@@ -51,6 +53,7 @@ Metric        | Data           | Statistic  |
 | Number of part-time wine standards assistants| - | 5
 | Number of vineyards| All types | approx. 700
 | Number of traders| All types | approx. 1,330
+
 
 **Key Performance Indicators**
 
