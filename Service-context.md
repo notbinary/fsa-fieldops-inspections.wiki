@@ -11,7 +11,7 @@ Dairy hygiene inspections are conducted unannounced at approximately **8,500 dai
 
 Dairy farms are inspected on a complex frequency cycle of 10 year, two year or six month inspections, dependent on the primary product, the leading inspection body, the outcome of previous inspections and the status of any current enforcements.
 
-FSA dairy inspections are organised across nine areas across England and Wales and inspections are delivered by:
+FSA dairy inspections are organised across **nine areas** across England and Wales and inspections are delivered by:
 
 * 9 x Full-time Dairy Hygiene Inspectors (DHIs) allocated to time critical and/or high risk cases.
 * 25 x Part-time Dairy Hygiene Inspectors (MHIs) backfilled using Meat Hygiene Inspectors as required.
@@ -24,7 +24,7 @@ Meat hygiene policy is owned and defined by the FSA.
 
 Meat Plant Inspections are carried out at approximately **900 Food Business Operator** (FBO) establishments across England & Wales by approximately **450 permanent** and **350 contract inspectors and veterinarians**.
 
-The FBOs are distributed across 12 operational areas in England and Wales, each with an area manager, and 33 clusters, each with an Inspection Team Leader (ITL). A cluster may cover any number of FBOs depending on size and scale of the plants and complexity of their operations.
+The FBOs are distributed across **12 operational areas** in England and Wales, each with an area manager, and **33 clusters**, each with an Inspection Team Leader (ITL). A cluster may cover any number of FBOs depending on size and scale of the plants and complexity of their operations.
 
 **Note.** In Northern Ireland, officials from the Department of Agriculture, Environment and Rural Affairs (DAERA) carry out meat hygiene official controls in approved establishments on behalf of the FSA.
 
@@ -32,7 +32,7 @@ The FBOs are distributed across 12 operational areas in England and Wales, each 
 
 In addition to the ongoing meat hygiene and veterinary inspections at meat plants, unannounced inspections (UAI) are conducted in standalone cutting plants; co-located cutting plants; and ready-to-eat plants.
 
-UAI part of Field Operations and is organised across three regions (North, East, and Wales & West). There are approximately: **800 standalone cutting plants**; and **400 co-located cutting plants**.
+UAI part of Field Operations and is organised across **three regions** (North, East, and Wales & West). There are approximately: **800 standalone cutting plants**; and **400 co-located cutting plants**.
 
 Unannounced inspections are delivered by:
 * 3 x Full-time UAI Leads
@@ -48,7 +48,7 @@ Audits are delivered by:
 
 ## Wine  
 
-Wine Standards inspections are conducted to support EU marketing regulations on the importing, labelling and making of wine in the UK. Inspections cover six areas across England, Wales and Northern Ireland. There is some interaction with the equivalent inspection service in Scotland.
+Wine Standards inspections are conducted to support EU marketing regulations on the importing, labelling and making of wine in the UK. Inspections cover **six areas** across England, Wales and Northern Ireland. There is some interaction with the equivalent inspection service in Scotland.
 
 Wine Standards policy is owned and defined by Defra.
 
