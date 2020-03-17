@@ -23,50 +23,46 @@
 * [Definition](service-definition)
 * [Context](service-context)
 * [Users and Stakeholders](users-and-stakeholders)
-* [User Journeys Comparison](user-journeys-comparison)
-* [Tooling comparison](Tooling-comparison)
-* [Information flow](Information-flow)
 * [Service Blueprint](service-blueprint) 
 * [Timeline](service-timeline)
 * [Volumes and Metrics](volumes-and-metrics)
 * [Constraints](service-constraints)
 * [Success Criteria](service-success-criteria)
 * [Monitoring and Measurement](monitoring-and-measurement)
-* [Security Considerations](security-considerations)
+
+**Services Comparison**
+
+* [Macro Framework](macro-comparison) 
+* [User Journeys](user-journeys-comparison)
+* [Tooling](Tooling-comparison)
+  * [Dairy](dhi-process-and-task-flow)
+  * [Meat](uai-process-and-task-flow)
+  * [Wine](wine-process-and-task-flow)
+* [Information Requirements](Information-flow)
 
 **Dairy Hygiene Inspection**
 
-* [Context](dhi-context) 
+* [Context](service-context#dairy) 
 * [User Needs](dhi-user-needs)
 * [User Journey](dhi-user-journey) 
 * [Pains and Opportunities](dhi-pains-and-opportunities)
-* [Process and Task Flow](dhi-process-and-task-flow)
-* [Technology and Data](dhi-technology-and-data)
-* [User Stories](dhi-user-stories) 
-* [Scorecard](dhi-scorecard)
-* [Prototypes](dhi-prototypes)
+* [Dairy Task Flow](dhi-process-and-task-flow)
 
 **Unannounced Inspection**
 
-* [Context](uai-context) 
+* [Context](service-context#meat) 
 * [User Needs](uai-user-needs)
 * [User Journey](uai-user-journey) 
 * [Pains and Opportunities](uai-pains-and-opportunities)
 * [Process and Task Flow](uai-process-and-task-flow)
-* [Technology and Data](uai-technology-and-data)
-* [User Stories](uai-user-stories) 
-* [Scorecard](uai-scorecard)
 
 **Wine Inspection**
 
-* [Context](wine-context) 
+* [Context](service-context#wine) 
 * [User Needs](wine-user-needs)
 * [User Journey](wine-user-journey) 
 * [Pains and Opportunities](wine-pains-and-opportunities)
 * [Process and Task Flow](wine-process-and-task-flow)
-* [Technology and Data](wine-technology-and-data)
-* [User Stories](wine-user-stories) 
-* [Scorecard](wine-scorecard)
 
 **Reference**
 
