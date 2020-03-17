@@ -17,14 +17,15 @@ For each stakeholder, the mapping describes their role and influence on the serv
 - [ ] List principal and additional user segments (User Research Lead)
 - [ ] Identify unique grouping characteristic of each user segment (User Research Lead)
 
-The user segments identified for this discovery cover the roles and/or teams involved in the delivery of core inspection work, spanning planning, scheduling and preparing for inspections; conducting them and issuing enforcements and finally reporting on them. 
+The user segments identified for this discovery cover the roles and/or teams involved in the delivery of core inspection work. These user's roles span planning, scheduling and preparing for inspections, conducting them, issuing enforcements reporting on them. They also encompass technical or team leadership and coordination.
   
 * These are the main candidates for user research. 
 * [Personas](user-research#about-personas) for priority user segments are elaborated with [user needs](user-needs). 
 
 ### Principal User Segments
 
-
+* Full time inspectors
+* Inspection Team Leads
 
 ### Additional User Segments 
 
