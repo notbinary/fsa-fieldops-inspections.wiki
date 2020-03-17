@@ -11,7 +11,7 @@ Dairy hygiene inspections are conducted unannounced at approximately **8,500 dai
 
 Dairy farms are inspected on a complex frequency cycle of 10 year, two year or six month inspections, dependent on the primary product, the leading inspection body, the outcome of previous inspections and the status of any current enforcements.
 
-FSA dairy inspections are organised across **nine areas** across England and Wales and inspections are delivered by:
+FSA dairy inspections are organised around **nine areas** across England and Wales and inspections are delivered by:
 
 * 9 x Full-time Dairy Hygiene Inspectors (DHIs) allocated to time critical and/or high risk cases.
 * 25 x Part-time Dairy Hygiene Inspectors (MHIs) backfilled using Meat Hygiene Inspectors as required.
