@@ -10,19 +10,23 @@ The blueprint for Field Operations Inspections is split into three sections, eac
 
 ### Dairy Hygiene
 INSERT PDF IMAGE
+
 https://drive.google.com/open?id=1Z8RTAyLj8FyxWBM5sTa4shzFb5eVtU-M
 
 ### Meat Hygiene (UAI and Audit)
 INSERT PDF IMAGE
+
 https://drive.google.com/open?id=1ECU1zbA1z-T9JgegO1d8RWYPR5A1x-wo
 
 ### Wine Standards
 INSERT PDF IMAGE
+
 https://drive.google.com/open?id=1yu1A3ke_Z2m9MSrtc-smXkX1xpVOpktm
 
 The blueprint shows three key elements to consider when putting together Field Ops Inspections as a service: service value chain; user journey stages; and service enabling components.
 
-The blueprint is available in Google Sheets format: 
+The blueprint is available in Google Sheets format:
+ 
 https://drive.google.com/open?id=1OslSNPH1nC7HE3IPYpeHy9ZUc4U4oVUPOsUSt_Q5yvc
 
 ## Service value chain
