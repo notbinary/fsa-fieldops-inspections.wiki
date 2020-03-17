@@ -1,5 +1,3 @@
-- [ ] Identify and assess management information (Service Lead)
-
 Given that all three inspection teams are gathering, collating and storing large amounts of data and information it has been surprising how difficult it has proved to see where that information is leveraged for the purpose of monitoring and measuring Field Operations progress and performance. Monitoring is effectively being done at a very local level within each team and often tracked manually.
 
 There is an appetite amongst all reporting teams to leverage PowerBI for reporting and an acknowledgement that the data required is currently collated in multiple formats and tools, that there is duplication and double-handling in many cases, and inconsistent quality of information captured.
