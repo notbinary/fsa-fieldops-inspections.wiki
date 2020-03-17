@@ -1,10 +1,20 @@
 - [ ] Identify and assess management information (Service Lead)
 
-Due to the way the three inspection 
-It has proved difficult to get a view of the data analysis and reporting
+Given that all three inspection teams are gathering, collating and storing large amounts of data and information it has been surprising how difficult it has proved to see where that information is leveraged for the purpose of monitoring and measuring Field Operations progress and performance. Monitoring is effectively being done at a very local level within each team and often tracked manually.
 
 ### Dairy
 
+There is no formal monitoring and measurement approach for Dairy Hygiene Inspections. Dairy does have probably the most mature set of Key Performance Indicators that drive how many farms should be inspected 
+
+The Change & Business Implementation team does not currently provide or support any data analysis or reporting for the Dairy Hygiene Inspection team although some initial discussions and attempts to obtain the data required for dairy hygiene service reporting have taken place. Further work is partly on hold pending the outcome of this discovery.
+
+Some limited data on dairy inspections can be leveraged via the charging process. Currently the dairy hygiene team produces a spreadsheet to record raw cows drinking milk sampling visits which is uploaded to an Oracle invoicing system.
+
+The K2 Scheduler provides some data on when inspections are due based on their current inspection cycle and/or risk status. However effective monitoring is made difficult by the scheduler being set up based on meat hygiene inspection areas rather than the nine dairy areas. 
+
+Effective monitoring and measurement on the number of visits and outcomes of inspections is made more difficult by the proliferation of places where information is stored and maintained.
+
+There is no apparent reporting plan or clarity about what information would be useful for measuring the service.
 
 ### Meat (UAI/Audit)
 
@@ -12,6 +22,11 @@ It has proved difficult to get a view of the data analysis and reporting
 ### Wine
 Nearly all data captured as part of wine standards inspections is stored in a MS Access database. This is not compatible with PowerBI which is typically used for data analysis and reporting across Field Operations making it difficult to present service level information, or compare and contrast wine inspection data with that from meat and dairy. 
 
+The Change & Business Implementation team does not currently provide or support any data analysis or reporting for the Wine Standards Inspection team.
+
+Performance data is collated in the wine standards database. This includes an Excel spreadsheet for tracking visits which is maintained manually by inspectors. This is used to monitor progress through the year.
+
+KPIs for inspectors were first set in July 2019. Based on current FBO numbers and inspection frequencies, each full-time inspector has a target of 172 inspections to complete per year. There is a pro rata target for part-time inspectors.
  
 
 
