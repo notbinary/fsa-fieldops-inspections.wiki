@@ -1,16 +1,51 @@
-## Service stakeholders 
+## Service stakeholders and stakeholder mapping
+The following subsections summarise the key user, internal, and external stakeholders identified as playing a role in Dairy, Meat, and Wine inspections.
 
-The service stakeholders identified for this discovery cover the roles and/or teams involved in delivering <one-line statement or summary of service>.
+For each stakeholder, their primary role in relation to inspections is listed. Their influence and/or objective in relation to the corresponding inspection is also shown. This information helps identify leading and supporting players in the inspection service. It also helps identify where stakeholders are contributors and/or consumers of the service.
 
-- [ ] Identify relevant stakeholder groupings for this service (Service Lead)
-- [ ] List internal and external stakeholders (Service Lead)
+### Dairy
 
-## Stakeholder mapping
+**Internal stakeholders**
+INSERT TABLE
 
-For each stakeholder, the mapping describes their role and influence on the service, and their objective or interest in ensuring the service operates successfully.
+**External stakeholders**
+INSERT TABLE
 
-- [ ] Insert stakeholder mapping image 
-- [ ] Link to mapping document
+***
+
+### Meat
+
+**Internal stakeholders**
+
+| Stakeholder 	| Role 	| Influence / Objective 	|
+|------------------------------------	|--------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------	|
+| Inspection Team Lead 	| Manages a cluster of meat plants. 	| Oversees the allocation of MHIs.<br>Releases MHIs for other inspection work.<br>Ensures inspection resource requirements are managed. 	|
+| Meat Hygiene Inspector 	| Conducts meat hygiene inspections. 	| Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
+| Contract Meat Hygiene Inspector 	| Conducts meat hygiene inspections. 	| Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
+| Official Veterinarian 	| Provides veterinary oversight.<br>Conducts some meat hygiene audit work. 	| Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
+| Field Veterinary Lead 	| Manages veterinary expert team. 	| Provides technical leadership and guidance.<br>Ensures official vets are supported in the field.<br>Supports the FSA relationship with industry. 	|
+| Field Veterinary Coordinator 	| Schedules unannounced inspections. 	| Oversees the allocation of UAIs.<br>Ensures inspection resource requirements are managed. 	|
+| Unannounced Inspection Lead 	| Manages and supports the UAI team. 	| Provides technical leadership and guidance.<br>Ensures UAIs are supported in the field.<br>Supports the FSA relationship with industry. 	|
+| Unannounced Inspector 	| Conducts unannounced meat hygiene inspections. 	| Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
+| Auditor 	| Conducts meat hygiene audits. 	| Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
+| Field Operations 	| Broader team of inspection and support services. 	| Delivers the FSA food safety remit.<br>Enables inspection teams. 	|
+| Operations Assurance 	| Group of teams providing process and business support. 	| Delivers the FSA food safety remit.<br>Enables audit teams. 	|
+| CSU 	| Provides business support. 	| Facilitates inspection and related work. 	|
+| FSA Legal 	| Provides legal oversight and guidance. 	| Provides technical expertise.<br>Ensures FSA operates to the correct legal frameworks.<br><br>Facilites inspection and related work. 	|
+| FSA IT / FSA Digital 	| Provides technology solutions and support. 	| Enables Field Operations.<br>Facilitates inspections with technical solutions. 	|
+| FSA Finance / Revenue & Accounting 	| Manages charging for inspection services. 	| Depends on accurate and timely data for charging.<br>Contributes to the FSA relationship with FBOs. 	|
+
+**External stakeholders**
+
+### Wine
+
+**Internal stakeholders**
+INSERT TABLE
+
+**External stakeholders**
+INSERT TABLE
+
+***
 
 ## User segments
 
