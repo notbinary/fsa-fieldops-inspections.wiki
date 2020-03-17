@@ -35,8 +35,10 @@ In addition to the ongoing meat hygiene and veterinary inspections at meat plant
 UAI part of Field Operations and is organised across **three regions** (North, East, and Wales & West). There are approximately: **800 standalone cutting plants**; and **400 co-located cutting plants**.
 
 Unannounced inspections are delivered by:
+* 9 x Field Veterinary Leads
+* 18 x Field Veterinary Coordinators
 * 3 x Full-time UAI Leads
-* Part-time UAI inspectors (Meat Hygiene Inspectors released by Inspection Team Leads from routine meat hygiene roles).
+* 24 x Part-time UAI inspectors (Meat Hygiene Inspectors released by Inspection Team Leads from routine meat hygiene roles).
 
 The schedule of unannounced inspections is closely intertwined with meat plant audits. Meat plant audits are conducted by the Audit team which is part of Operations Assurance. The outcome from an audit drives the frequency and nature of UAI visits although the two sets of reports are separate and distinct.
 
