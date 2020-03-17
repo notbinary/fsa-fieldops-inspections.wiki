@@ -2,27 +2,47 @@
 
 Given that all three inspection teams are gathering, collating and storing large amounts of data and information it has been surprising how difficult it has proved to see where that information is leveraged for the purpose of monitoring and measuring Field Operations progress and performance. Monitoring is effectively being done at a very local level within each team and often tracked manually.
 
+There is an appetite amongst all reporting teams to leverage PowerBI for reporting and an acknowledgement that the data required is currently collated in multiple formats and tools, that there is duplication and double-handling in many cases, and inconsistent quality of information captured.
+
 ### Dairy
 
-There is no formal monitoring and measurement approach for Dairy Hygiene Inspections. Dairy does have probably the most mature set of Key Performance Indicators that drive how many farms should be inspected 
+There is no formal monitoring and measurement approach for Dairy Hygiene Inspections. Dairy does have probably the most mature set of Key Performance Indicators that drive how many farms should be inspected for each of its inspection cycles.
 
-The Change & Business Implementation team does not currently provide or support any data analysis or reporting for the Dairy Hygiene Inspection team although some initial discussions and attempts to obtain the data required for dairy hygiene service reporting have taken place. Further work is partly on hold pending the outcome of this discovery.
+Effective monitoring and measurement on the number of visits and outcomes of inspections is made more difficult by the proliferation of places where information is stored and maintained.
+
+The Change & Business Implementation team does not currently provide or support any data analysis or reporting for the Dairy Hygiene Inspection team although some initial discussions and attempts to obtain the data required for dairy hygiene service reporting have taken place. Further work is on hold, partly pending the outcome of this discovery.
 
 Some limited data on dairy inspections can be leveraged via the charging process. Currently the dairy hygiene team produces a spreadsheet to record raw cows drinking milk sampling visits which is uploaded to an Oracle invoicing system.
 
 The K2 Scheduler provides some data on when inspections are due based on their current inspection cycle and/or risk status. However effective monitoring is made difficult by the scheduler being set up based on meat hygiene inspection areas rather than the nine dairy areas. 
 
-Effective monitoring and measurement on the number of visits and outcomes of inspections is made more difficult by the proliferation of places where information is stored and maintained.
-
-There is no apparent reporting plan or clarity about what information would be useful for measuring the service.
-
 ### Meat (UAI/Audit)
 
+The Change & Business Implementation team currently provides and supports fairly comprehensive data analysis or reporting for the Meat Hygiene Inspection team. 
+
+Most reporting is focused on data captured via the Timesheet and Charging systems; all meat hygiene inspector and official vet time is logged against activity codes with related charging rates.
+
+The reports requested by heads of department have been formalised as Business Review Reports. This provides a view of the hours worked, activities logged (with a focus on non-chargeable hours), and normal hours or overtime.
+* Financial year N-code hours
+* Financial year N-code breakdown
+* Comparative 12 month rolling view
+* Financial year overtime hours
+* Financial year overtime breakdown
+
+CBI have also shown that a more granular level of data can be reported to allow regional and national views, reporting on other activity codes including inspection (INSP) and audit (IAUD).
+
+For UAI, CBI produces a two page report incorporating:
+* Target to Submit Met - monthly view on the number of inspection reports submitted.
+* Individual UAI performance - inspector level reporting.
+
+There is ongoing work with the Audit team and investigation into tracking service delivery partner performance.
+
+Target to submit reports is driven by a KPI to submit reports within five days and to approve reports within a further five days.
 
 ### Wine
 Nearly all data captured as part of wine standards inspections is stored in a MS Access database. This is not compatible with PowerBI which is typically used for data analysis and reporting across Field Operations making it difficult to present service level information, or compare and contrast wine inspection data with that from meat and dairy. 
 
-The Change & Business Implementation team does not currently provide or support any data analysis or reporting for the Wine Standards Inspection team.
+The Change & Business Implementation team does not currently provide or support any data analysis or reporting for the Wine Standards Inspection team. Further work is on hold pending the outcome of this discovery.
 
 Performance data is collated in the wine standards database. This includes an Excel spreadsheet for tracking visits which is maintained manually by inspectors. This is used to monitor progress through the year.
 
