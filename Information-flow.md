@@ -1,4 +1,7 @@
 Tool agnostic information flow - common information/data that is being used at each stage of the inspections.
+
+This table can be used in conjunction with the [Tooling Comparison](../Tooling-comparison) table. This table looks at the data flowing in and out through the stages of inspection. The format is similiar to the tooling comparison table: the stages of inspection and jobs to be done follow are the same. At each stage and job level the data coming in is presented in a tool agnostic way. That is, the commonalities that are across all inspection services are shown without their respective tools. This could be used when planning development work in order to keep an eye on scability of a service.
+
 | **Stage of inspection** | **Job to be done**              | **Data used (all)**                                                    |
 |---------------------|-----------------------------|--------------------------------------------------------------------|
 | **Planning**            |                             |                                                                    |
