@@ -32,7 +32,7 @@
 | MSM | |  |
 | NC | Non-Compliance | Minor, Major or Critical failure of FBO to comply with requirements for approved activities. |
 | NFCU | National Food Crime Unit | Intelligence sharing with FSA |
-| Official Controls | Audit or inspection tasks | Defined within EU law (EC) 625/2017 Recital 4, Article 9, Section I, Chapter II. . Reference: MOC 3.7.2. |
+| Official Controls | Audit or inspection tasks | The checks and measures designed to assure food safety. Defined within EU law (EC) 625/2017 Recital 4, Article 9, Section I, Chapter II. . Reference: MOC 3.7.2. |
 | OTM | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
 | OV |  ||
 | PAC | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
