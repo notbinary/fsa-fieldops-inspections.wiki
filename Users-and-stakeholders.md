@@ -48,7 +48,7 @@ INSERT TABLE
 ***
 
 ## User segments
-
+[Uploaded file](uploads/User_Segments_Map_-_FOI_1.pdf)
 - [ ] List principal and additional user segments (User Research Lead)
 - [ ] Identify unique grouping characteristic of each user segment (User Research Lead)
 
