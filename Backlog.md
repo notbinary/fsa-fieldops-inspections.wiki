@@ -19,7 +19,7 @@ The majority of opportunities revolve around these core principles:
 | Stage | Extend | Start | Queue | Stop |
 |---|---|---|---|---|
 | [Plan](#plan) | Standardise FBO Profiles | Standardise allocations data model | Streamline and automate allocations | Stop meat cluster based allocations |
-| [Schedule](#schedule) | Extend FBO cluster mapping tool | Protect inspector time | Standardise scheduling decision factors | Stop invisible scheduling |
+| [Schedule](#schedule) | Extend FBO cluster mapping tool | Protect inspector time | Standardise scheduling decision factors |  |
 | [Prepare](#prepare) | Share good prep practice | Use a single repository | Streamline visit information pack | Stop using unversioned checklists |
 | [Inspect](#inspect) | Standardise on-the-go report | Standardise official inspection  paperwork | Standardise evidence gathering and capture |  |
 | [Report](#report) |  | Standardise letter templates | Streamline report review and distribution | Stop emailing reports |
@@ -49,8 +49,6 @@ Inspector diarises and liaises with FBO as necessary.
 ### Protect inspector time  
 
 ### Standardise scheduling decision factors  
-
-### Stop invisible scheduling
 
 
 
