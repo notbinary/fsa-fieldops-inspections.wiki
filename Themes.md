@@ -1,6 +1,8 @@
-The discovery finds that 
+## Summary
 
-1. Inspections is a [service capable](#service-capable) endeavour, but the FSA is not ready for Inspections as a Service
+The discovery finds that: 
+
+1. Inspections is a [service capable](#service-capable) endeavour, but the FSA is not geared for delivering 'Inspections-as-a-Service'
 2. Legacy [silos embed structures](pervasive-silos) and behaviours that impede a service approach
 3. Domain services have [evolved organically](organic-evolution), allowing local innovation to flourish but leaving systems disjointed and vulnerable.
 
@@ -8,21 +10,21 @@ The individual service domains have flexibility and autonomy to own and fulfil t
 
 
 
-### Service capable
+## Service capable
 
-The FSA can be described as delivering meat, dairy or wine inspection services, but not as operating 'Inspections as a Service', with a consistent and scalable approach across its portfolio. 
+The FSA can be described as delivering meat, dairy or wine inspection services, but not as operating 'Inspections-as-a-Service', with a consistent and scalable approach across its portfolio. 
 
-* Examining the [macro context](macro-comparison) of each service shows that there are commonalities across the principles, drivers, operations and practices for implementing official controls in each food domain. 
+* Examining the [macro context](macro-comparison) of each service within scope shows that there are commonalities across the principles, drivers, operations and practices for implementing official controls in each food domain. 
 
 * There is also a common inspection lifecycle that applies in each area, with defined triggers and outcomes. In each area, the same jobs need to be done in order to fulfil inspection duties. 
 
-However, different tools, team structures and targets are in place for each inspection domain, which thwarts a coherent FSA-wide service operation. 
+However, different tools, team structures and targets are in place for each inspection domain, which thwarts a coherent FSA-wide inspection service operation.  There is currently no consistent or appropriate operational or technological infrastructure in place that can be either lifted and shifted or scaled to turn-key provision a common inspections approach in other areas that the FSA has responsibility for.
 
 This is compounded by both unclear ownership and positioning that cascades to inspection domains and an absence of a clear strategy for defining and managing the ongoing relationship with FBO customers, which can guide coherent service development.  
 
 
 
-### Pervasive silos
+## Pervasive silos
 
 The FSA has absorbed wine and dairy inspection responsibilities on top of  the original meat hygiene standards remit. Each area is largely autonomous. 
 
@@ -36,7 +38,7 @@ The current structure seems to work against efficient service delivery, and the 
 
 
 
-### Organic evolution
+## Organic evolution
 
 While each area has operational autonomy, each domain is effectively competing with the others for resources and development support. Having entrenched silos (albeit under the same Field Ops umbrella) and in the absence of a coherent service or technology design strategy, each area has evolved organically to deliver its official controls responsibilities.  
 
