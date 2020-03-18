@@ -9,7 +9,13 @@ For each stakeholder, their primary role in relation to inspections is listed. T
 INSERT TABLE
 
 **External stakeholders**
-INSERT TABLE
+| Stakeholder 	| Role 	| Influence/Objective 	|
+|-----------------------	|----------------------------------------------------------------------------------------	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+| FBO 	| Operates one or more food business types.<br>Operates in dairy, meat, or wine sectors. 	| Main player in compliance/non-compliance with regulations.<br>Creates demand for inspection services.<br>Response to enforcements determines future inspection need. 	|
+| Defra 	| Policy holder for some food safety and related<br>regulations. 	| Policy decisions can inform or drive inspection planning and<br>scheduling. 	|
+| APHA 	| Protects the health and welfare of animals.<br>Protects general public . 	| APHA inspection outcome can determine FSA scheduling.<br>Contributes to the wider inspection experience of FBOs. 	|
+| Red Tractor Assurance 	| Provides food standards assurance.<br>Conducts its own food standards inspections. 	| Red Tractor inspection outcome can determine FSA scheduling.<br>Contributes to the wider inspection experience of FBOs. 	|
+| Local Authority 	| Responsible for food safety at various stages<br>of the food chain. 	| Local authority inspection outcome can determine FSA scheduling.<br>Contributes to the wider inspection experience of FBOs. 	|
 
 ***
 
