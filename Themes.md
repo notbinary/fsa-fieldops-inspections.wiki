@@ -4,7 +4,7 @@ The discovery finds that
 2. Legacy [silos embed structures](pervasive-silos) and behaviours that impede a service approach
 3. Domain services have [evolved organically](organic-evolution), allowing local innovation to flourish but leaving systems disjointed and vulnerable.
 
-The individual service domains have flexibility and autonomy to own and fulfil their official controls obligations. 
+The individual service domains have flexibility and autonomy to own and fulfil their official controls obligations. This comes at the expense of a shared inspections service vision and supporting infrastructure (across people, processes and technology).
 
 
 
