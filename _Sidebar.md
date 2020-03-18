@@ -40,30 +40,6 @@
   * [Wine](wine-process-and-task-flow)
 * [Information Requirements](Information-flow)
 
-**Dairy Hygiene Inspection**
-
-* [Context](service-context#dairy) 
-* [User Needs](dhi-user-needs)
-* [User Journey](dhi-user-journey) 
-* [Pains and Opportunities](dhi-pains-and-opportunities)
-* [Dairy Task Flow](dhi-process-and-task-flow)
-
-**Unannounced Inspection**
-
-* [Context](service-context#meat) 
-* [User Needs](uai-user-needs)
-* [User Journey](uai-user-journey) 
-* [Pains and Opportunities](uai-pains-and-opportunities)
-* [Process and Task Flow](uai-process-and-task-flow)
-
-**Wine Inspection**
-
-* [Context](service-context#wine) 
-* [User Needs](wine-user-needs)
-* [User Journey](wine-user-journey) 
-* [Pains and Opportunities](wine-pains-and-opportunities)
-* [Process and Task Flow](wine-process-and-task-flow)
-
 **Reference**
 
 - [Background Documents](references)
