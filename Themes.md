@@ -2,55 +2,44 @@
 
 ### Service capable
 
-*... not quite service ready*
+The FSA can be described as delivering meat, dairy or wine inspection services, but not as operating 'Inspections as a Service', with a consistent and scalable approach across its portfolio. 
 
-* There is service potential, but it is incomplete
+* Examining the [macro context](macro-comparison) of each service shows that there are commonalities across the principles, drivers, operations and practices for implementing official controls in each food domain. 
 
-* Unclear ownership cascades to inspection domains
+* There is also a common inspection lifecycle that applies in each area, with defined triggers and outcomes. In each area, the same jobs need to be done in order to fulfil inspection duties. 
 
-* Customer relationship management
+However, different tools, team structures and targets are in place for each inspection domain, which thwarts a coherent FSA-wide service operation. 
+
+This is compounded by unclear ownership that cascades to inspection domains and an absence of a clear strategy for defining and managing the ongoing relationship with FBO customers.  
 
 
 
 ### Pervasive silos
 
-* governance > ops > tools
+The FSA has absorbed wine and dairy inspection responsibilities on top of  the original meat hygiene standards remit. Each area is largely autonomous. 
 
-* hard to get cohesion / shared vision 
+These silos can be felt at each level of services, despite the underlying commonalities - from governance, through operation, and right down to the processes and tools that are developed, used and maintained by or for each area. 
 
-Operational **silos** are reflected in processes and tools
+With many different ways of delivering the same activities (albeit in different contexts), it is hard to develop a coherent approach or shared vision that can be practically applied to help the teams realise the common FSA mission. 
 
-Ops structure works against efficient delivery
+A notable exception to domain autonomy is the reliance on meat inspectors to supplement resourcing in dairy, wine and for unannounced meat visits. While it affords some operational flexibility and staff development opportunities, often it leaves services at the mercy of pressures in ongoing meat inspection spaces. 
 
-Legacy staffing strategy constrains delivery model
-
-Complex inter-agency interactions constrains the delivery model
+The current structure seems to work against efficient service delivery, and the legacy staffing strategy - including around resource sharing, role enhancement and reliance on delivery partner - constrains the delivery model. 
 
 
 
 ### Organic evolution
 
-* workarounds get the job done
+While each area has operational autonomy, each domain is effectively competing with the others for resources and development support. Having entrenched silos (albeit under the same Field Ops umbrella) and in the absence of a coherent service or technology design strategy, each area has evolved organically to deliver its official controls responsibilities.  
 
-* delicate balance
+As a result, each area has developed its own workarounds to get the job done.  These 'needs-must' innovations quickly become embedded into practice, and while they might solve a local issue, they often exacerbate other parts of the process:
 
-* hard to stop or break practice
+* processing effort and data are duplicated
+* extra handoffs (and therefore points of failure) are systematised 
+* automation possibilities are not realised
 
-Not designed
+Tools and templates are developed that are limited by the digital capability and literacy of the individuals producing them. This constrains and cements the idea of what is possible. 
 
-Technology needs to be appropriate to the user contexts and needs
+At the same time, experiences with how technology has previously been "done to" users colours how potential solutions are perceived or received, which can undermine future digital transformation effort. 
 
-Digital literacy constrains what is possible
-
-Lack of automation where appropriate
-
-Many handoffs, points of failure
-
-
-
-### Guidance interpretation
-
-
-
-
-
+The proliferation of localised and informal tools and workarounds leaves services delicately balanced. There creates an inherent systemic vulnerability.  It becomes hard to stop or break practice - even when something is actually causing more pain for users - because doing so has too great a risk of causing a service failure. 

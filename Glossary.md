@@ -46,6 +46,7 @@
 | PN | Prohibition Notice | Served to FBOs where serious infringement is found. |
 | PPE | Personal Protective Equipment | aprons, gloves, chainmail etc |
 | RAN | Remedial Action Notice|A RAN places a legal requirement on an FBO to take immediate action to achieve compliance with the Hygiene Regulations.   Reference: [MOC](#moc) (Ch.7 Enforcement).|
+| RCDM | Raw Cow Drinking Milk ||
 | RCP | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
 | RMOP | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
 | RTE | |  |
