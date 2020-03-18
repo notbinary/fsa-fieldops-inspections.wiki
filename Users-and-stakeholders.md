@@ -1,5 +1,5 @@
 ## Service stakeholders and stakeholder mapping
-The following subsections summarise the key user, internal, and external stakeholders identified as playing a role in Dairy, Meat, and Wine inspections.
+The following subsections summarise the key user, internal, and external stakeholders identified as playing a role in [Dairy](#dairy), [Meat](#meat), and [Wine](#wine) inspections.
 
 For each stakeholder, their primary role in relation to inspections is listed. Their influence and/or objective in relation to the corresponding inspection is also shown. This information helps identify leading and supporting players in the inspection service. It also helps identify where stakeholders are contributors and/or consumers of the service.
 
