@@ -1,4 +1,12 @@
-[Opportunities](Opportunities)
+The discovery finds that 
+
+1. Inspections is a [service capable](#service-capable) endeavour, but the FSA is not ready for Inspections as a Service
+2. Legacy [silos embed structures](pervasive-silos) and behaviours that impede a service approach
+3. Domain services have [evolved organically](organic-evolution), allowing local innovation to flourish but leaving systems disjointed and vulnerable.
+
+The individual service domains have flexibility and autonomy to own and fulfil their official controls obligations. 
+
+
 
 ### Service capable
 
@@ -10,7 +18,7 @@ The FSA can be described as delivering meat, dairy or wine inspection services, 
 
 However, different tools, team structures and targets are in place for each inspection domain, which thwarts a coherent FSA-wide service operation. 
 
-This is compounded by unclear ownership that cascades to inspection domains and an absence of a clear strategy for defining and managing the ongoing relationship with FBO customers.  
+This is compounded by both unclear ownership and positioning that cascades to inspection domains and an absence of a clear strategy for defining and managing the ongoing relationship with FBO customers, which can guide coherent service development.  
 
 
 
@@ -38,8 +46,8 @@ As a result, each area has developed its own workarounds to get the job done.  T
 * extra handoffs (and therefore points of failure) are systematised 
 * automation possibilities are not realised
 
-Tools and templates are developed that are limited by the digital capability and literacy of the individuals producing them. This constrains and cements the idea of what is possible. 
+Tools and templates are developed that are limited by the digital capability and literacy of the individuals producing them. This both constrains and cements the idea of what is possible. 
 
 At the same time, experiences with how technology has previously been "done to" users colours how potential solutions are perceived or received, which can undermine future digital transformation effort. 
 
-The proliferation of localised and informal tools and workarounds leaves services delicately balanced. There creates an inherent systemic vulnerability.  It becomes hard to stop or break practice - even when something is actually causing more pain for users - because doing so has too great a risk of causing a service failure. 
+The proliferation of localised and informal tools and workarounds leaves services disjointed and delicately balanced. This creates an inherent systemic vulnerability. It becomes hard to [stop or break practice](backlog) - even when something is actually causing more pain for users - because doing so has too great a risk of causing a service failure.  
