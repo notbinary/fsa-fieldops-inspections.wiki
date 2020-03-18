@@ -60,22 +60,15 @@ INSERT TABLE
 ***
 
 ## User segments
-[Uploaded file](uploads/User_Segments_Map_-_FOI_1.pdf)
-- [ ] List principal and additional user segments (User Research Lead)
-- [ ] Identify unique grouping characteristic of each user segment (User Research Lead)
 
 The user segments identified for this discovery cover the roles and/or teams involved in the delivery of core inspection work. These user's roles span planning, scheduling and preparing for inspections, conducting them, issuing enforcements reporting on them. They also encompass technical or team leadership and coordination.
   
 * These are the main candidates for user research. 
 * [Personas](user-research#about-personas) for priority user segments are elaborated with [user needs](user-needs). 
 
-### Principal User Segments
-
 * Full time inspectors
 * Part time / assistant inspectors 
 * Field Veterinary Coordinators (UAI only)
 * Inspection Team Leads
 
-### Additional User Segments 
-
-*list here EDIT
+[![User segments](uploads/user-segments.jpg)](uploads/user-segments.jpg)
