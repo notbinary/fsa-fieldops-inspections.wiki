@@ -61,14 +61,15 @@ INSERT TABLE
 
 ## User segments
 
-The user segments identified for this discovery cover the roles and/or teams involved in the delivery of core inspection work. These user's roles span planning, scheduling and preparing for inspections, conducting them, issuing enforcements reporting on them. They also encompass technical or team leadership and coordination.
-  
-* These are the main candidates for user research. 
-* [Personas](user-research#about-personas) for priority user segments are elaborated with [user needs](user-needs). 
+The user segments identified for this discovery cover the roles and/or teams involved in the delivery of core inspection work. 
 
 * Full time inspectors
 * Part time / assistant inspectors 
 * Field Veterinary Coordinators (UAI only)
 * Inspection Team Leads
+
+These user roles span planning, scheduling and preparing for inspections, conducting them, issuing enforcements and reporting on visits. They also encompass technical or team leadership and coordination.
+  
+These are the main candidates for user research. [Personas](user-research#about-personas) for priority user segments are elaborated with [user needs](user-needs). 
 
 [![User segments](uploads/user-segments.jpg)](uploads/user-segments.jpg)
