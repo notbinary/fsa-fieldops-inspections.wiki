@@ -3,10 +3,23 @@ The following subsections summarise the key user, internal, and external stakeho
 
 For each stakeholder, their primary role in relation to inspections is listed. Their influence and/or objective in relation to the corresponding inspection is also shown. This information helps identify leading and supporting players in the inspection service. It also helps identify where stakeholders are contributors and/or consumers of the service.
 
+Stakeholders who support or have an interest in more than one inspection area are marked with an asterisk(*).
+
 ### Dairy
 
 **Internal stakeholders**
-INSERT TABLE
+| Stakeholder 	| Role 	| Influence / Objective 	|
+|------------------------------------	|-------------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------	|
+| Dairy Hygiene Inspection Lead | Manages DHIs within a region. | Ensures inspection resource requirements are managed. <br> Supports DHIs in the field.	|
+| Dairy Hygiene Inspector | Conducts dairy hygiene inspections. 	| Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
+| Contract Dairy Hygiene Inspector <br> (from April 2020) 	| Conducts meat hygiene inspections.| Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
+| Field Operations* 	| Broader team of inspection and support services. 	| Delivers the FSA food safety remit.<br>Enables inspection teams. 	|
+| Operations Assurance* 	| Group of teams providing process and business support. 	| Supports the delivery of the FSA food safety remit.<br>Enables activity approval. <br>Enables contract management. 	|
+| CSU* 	| Provides business support. 	| Facilitates inspection and related work. 	|
+| FSA Legal* 	| Provides legal oversight and guidance. 	| Provides technical expertise.<br>Ensures FSA operates to the correct legal frameworks.<br><br>Facilites inspection and related work. 	|
+| FSA IT / FSA Digital*	| Provides technology solutions and support. 	| Enables Field Operations.<br>Facilitates inspections with technical solutions. 	|
+| FSA Finance / Revenue & Accounting* 	| Manages charging for inspection services. 	| Depends on accurate and timely data for charging.<br>Contributes to the FSA relationship with FBOs. 	|
+
 
 **External stakeholders**
 | Stakeholder 	| Role 	| Influence/Objective 	|
@@ -14,8 +27,7 @@ INSERT TABLE
 | FBO 	| Operates one or more food business types.<br>Operates in dairy, meat, or wine sectors. 	| Main player in compliance/non-compliance with regulations.<br>Creates demand for inspection services.<br>Response to enforcements determines future inspection need. 	|
 | Defra 	| Policy holder for some food safety and related<br>regulations. 	| Policy decisions can inform or drive inspection planning and<br>scheduling. 	|
 | APHA 	| Protects the health and welfare of animals.<br>Protects general public . 	| APHA inspection outcome can determine FSA scheduling.<br>Contributes to the wider inspection experience of FBOs. 	|
-| Red Tractor Assurance 	| Provides food standards assurance.<br>Conducts its own food standards inspections. 	| Red Tractor inspection outcome can determine FSA scheduling.<br>Contributes to the wider inspection experience of FBOs. 	|
-| Local Authority 	| Responsible for food safety at various stages<br>of the food chain. 	| Local authority inspection outcome can determine FSA scheduling.<br>Contributes to the wider inspection experience of FBOs. 	|
+| Red Tractor Assurance* 	| Provides food standards assurance.<br>Conducts its own food standards inspections. 	| Red Tractor inspection outcome can determine FSA scheduling.<br>Contributes to the wider inspection experience of FBOs. 	| Local Authority* 	| Responsible for food safety at various stages<br>of the food chain. 	| Local authority inspection outcome can determine FSA scheduling.<br>Contributes to the wider inspection experience of FBOs. 	|
 
 ***
 
@@ -35,19 +47,19 @@ INSERT TABLE
 | Unannounced Inspector 	| Conducts unannounced meat hygiene inspections. 	| Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
 | Auditor 	| Conducts meat hygiene audits. 	| Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
 | Field Operations 	| Broader team of inspection and support services. 	| Delivers the FSA food safety remit.<br>Enables inspection teams. 	|
-| Operations Assurance 	| Group of teams providing process and business support. 	| Delivers the FSA food safety remit.<br>Enables audit teams. 	|
-| CSU 	| Provides business support. 	| Facilitates inspection and related work. 	|
-| FSA Legal 	| Provides legal oversight and guidance. 	| Provides technical expertise.<br>Ensures FSA operates to the correct legal frameworks.<br><br>Facilites inspection and related work. 	|
-| FSA IT / FSA Digital 	| Provides technology solutions and support. 	| Enables Field Operations.<br>Facilitates inspections with technical solutions. 	|
-| FSA Finance / Revenue & Accounting 	| Manages charging for inspection services. 	| Depends on accurate and timely data for charging.<br>Contributes to the FSA relationship with FBOs. 	|
+| Operations Assurance* 	| Group of teams providing process and business support. 	| Delivers the FSA food safety remit.<br>Enables activity approval. <br>Enables contract management. 	|
+| CSU* 	| Provides business support. 	| Facilitates inspection and related work. 	|
+| FSA Legal* 	| Provides legal oversight and guidance. 	| Provides technical expertise.<br>Ensures FSA operates to the correct legal frameworks.<br><br>Facilites inspection and related work. 	|
+| FSA IT / FSA Digital* 	| Provides technology solutions and support. 	| Enables Field Operations.<br>Facilitates inspections with technical solutions. 	|
+| FSA Finance / Revenue & Accounting* 	| Manages charging for inspection services. 	| Depends on accurate and timely data for charging.<br>Contributes to the FSA relationship with FBOs. 	|
 
 **External stakeholders**
 | Stakeholder 	| Role 	| Influence / Objective 	|
 |-----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------------------	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
 | FBO 	| Operates one or more food business types.<br>Operates in dairy, meat, or wine sectors. 	| Creates demand for inspection services.<br>Main player in compliance/non-compliance with regulations.<br><br>Response to enforcements determines future inspection need. 	|
-| Eville & Jones 	| Provides meat hygiene inspector resource.<br>Provides official veterinarian resource.<br>Will provide dairy inspector resource.<br>(from April 2020). 	| Enables Field Operations to deliver inspections.<br>Facilitates resource management and responds to demand.Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
-| Local Authority 	| Conducts meat hygiene inspections.<br>Can be part-time UAI inspector.<br>Can be part-time dairy inspector (April 2020). 	| Delivers inspections in the field.<br>Contributes to the wider inspection experience of FBOs. 	|
-| Red Tractor Assurance 	| Provides food standards assurance.<br>Conducts its own food standards inspections. 	| Red Tractor inspection outcome can determine FSA scheduling.<br>Contributes to the wider inspection experience of FBOs. 	|
+| Eville & Jones* 	| Provides meat hygiene inspector resource.<br>Provides official veterinarian resource.<br>Will provide dairy inspector resource.<br>(from April 2020). 	| Enables Field Operations to deliver inspections.<br>Facilitates resource management and responds to demand.Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
+| Local Authority* 	| Conducts meat hygiene inspections.<br>Can be part-time UAI inspector.<br>Can be part-time dairy inspector (April 2020). 	| Delivers inspections in the field.<br>Contributes to the wider inspection experience of FBOs. 	|
+| Red Tractor Assurance* 	| Provides food standards assurance.<br>Conducts its own food standards inspections. 	| Red Tractor inspection outcome can determine FSA scheduling.<br>Contributes to the wider inspection experience of FBOs. 	|
 
 ### Wine
 
