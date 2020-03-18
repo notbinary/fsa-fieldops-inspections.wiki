@@ -1,3 +1,5 @@
+Wine is the exception to the other inspection services in that it uses a single system throughout. The caveat to this is that while there is a single system that allows the full process to be followed users are, for reasons including a lack of trust in the systems, duplicating work throughout - Storing reports in both the MS Access Wine Database and personal and shared drives for example.
+
 ## Planning
 Assigned visit by FVC. Once completed the designated plants assigned to me I can contact other FVCs to see if they need help. Part-time UAI.
 | **Job to be done**                | **Tool**              | **How used**                                                                                                                                                              | **Notes**                                                                                                                              |
