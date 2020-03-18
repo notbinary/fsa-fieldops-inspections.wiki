@@ -3,7 +3,6 @@
 | ------- | --------------- | ----- |
 | ABP | Animal By-Product |  |
 | ACC | Aerobic Colony Count |  |
-| AO| Authorised Officer |Person (of grade OV, FVL, FVC or MHI) authorised to undertake UAIs to cutting plants under the direction of the relevant [FVL](#fvl) ([MOC](#moc) 3.7.1). Different role grades are permitted to inspect different establishments, as per [MOC](#moc) 3.7.5.|
 | AO| Auxiliary Officer | Person (of grade OV, FVL, FVC or MHI) authorised to undertake UAIs to cutting plants under the direction of the relevant [FVL](#fvc) (MOC 3.7.1). Different role grades are permitted to inspect different establishments, as per MOC 3.7.5.|
 | APHA | Animal and Plant Health Agency |Issues approvals for recipients of ABPs.|
 | AVM | Area Veterinary Manager **TBC** |Reference: MOC 3.7.10|
@@ -11,7 +10,7 @@
 | CCP | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
 | Chronos | Enforcement logging system | System for adding and updating FBO contraventions (used across all inspection and audit services). Built using the K2 platform. See [usage guidelines](https://drive.google.com/open?id=0B5q91glaCaJeU3ZiTmk3dnl6MVdYUHc5cDVBallkYm5GSkQ4) for UAI inspectors. |
 | CLS | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
-| DH# | Diary Hygiene artefact | DH1:<br />DH2:<br />DH3:<br />DH10: |
+| DH# | Dairy Hygiene artefact | DH1:<br />DH2:<br />DH3:<br />DH10: |
 | EAF | Extended Audit Frequency | Extended period granted to FBOs who consistently audit well, reducing visit frequency.  Reference: MOC 5.3.3. |
 | EMC | Electronic Movement Controls | Used in Wine inspections. Can be used to hold / prevent traffic of wine that has infringement. Physical versions are also used for Temporary Movement Controls and Prohibition Notivce. |
 | Enforcement |  |  |
@@ -25,7 +24,7 @@
 | FVL | Field Veterinary Leader||
 | GCP | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
 | GHE | Game Handling Establishment |  |
-| HACCP | |  |
+| HACCP | Hazard Analysis and Critical Control Points | [FBOs](#fbo) are legally obliged to implement food safety management practices and procedures. HACCP describe principles for managing food hygiene and safety hazards, against which these can be developed. See [FSA Guidelines](https://www.food.gov.uk/business-guidance/hazard-analysis-and-critical-control-point-haccp). |
 | HEO | Higher Executive Officer ||
 | HIN | Hygiene Improvement Notice||
 | ITL | Inspection Team leader | Manages the MHI |
@@ -37,8 +36,7 @@
 | MSM | |  |
 | NC | Non-Compliance | Minor, Major or Critical failure of FBO to comply with requirements for approved activities. |
 | NFCU | National Food Crime Unit | Intelligence sharing with FSA |
-| <a href="official-controls">Official Controls</a> | Audit or inspection tasks | Defined within EU law (EC) 625/2017 Recital 4, Article 9, Section I, Chapter II. . Reference: [MOC](#moc) 3.7.2. |
-| Official Controls | Audit or inspection tasks | The checks and measures designed to assure food safety. Defined within EU law (EC) 625/2017 Recital 4, Article 9, Section I, Chapter II. . Reference: MOC 3.7.2. |
+| <a href="official-controls">Official Controls</a> | Audit or inspection tasks | The checks and measures designed to assure food safety. Defined within EU law (EC) 625/2017 Recital 4, Article 9, Section I, Chapter II. . Reference: [MOC](#moc) 3.7.2. |
 | OTM | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
 | OV |  ||
 | PAC | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
@@ -70,8 +68,6 @@ See Manual of Official Controls, Chapter 7 (p.44) for an overview of the Hierarc
 | RAN  | Remedial Action Notice     |                                                              |
 | HIN  | Hygiene Improvement Notice |                                                              |
 | <a name="car">CAR</a>  | Corrective Action Required | *Referenced in [UAI checklist IS](https://drive.google.com/open?id=0B5q91glaCaJeb1hNM09VWE1Ma0lJTTdLclZnRThadFJXdWNB)*. <br />Infringement classification. Forms the basis of CARs Report (for new and outstanding CARs) used in Unannounced Inspections, as well as referenced in UAI Report. <br />Referenced as `CAR year/month-number` (eg, CAR `16/10-01`) |
-| EMC | Electronic Movement Control | Wine Inspection. |
-| PN | Prohibition Notice | Wine Inspection. |
-| TMC | Temporary Movement Control | Wine Inspection. |
-
-
+| EMC | Electronic Movement Control | Wine Inspection enforcement measure used to restrict or suspend goods transfer. |
+| PN | Prohibition Notice | Wine Inspection enforcement measure used to suspend goods exchange or sale. |
+| TMC | Temporary Movement Control | Wine Inspection enforcement measure used to restrict or suspend goods transfer. |
