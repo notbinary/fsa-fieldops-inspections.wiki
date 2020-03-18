@@ -1,6 +1,10 @@
 Given that all three inspection teams are gathering, collating and storing large amounts of data and information it has been surprising how difficult it has proved to see where that information is leveraged for the purpose of monitoring and measuring Field Operations progress and performance. Monitoring is effectively being done at a very local level within each team and often tracked manually.
 
-There is an appetite amongst all reporting teams to leverage PowerBI for reporting and an acknowledgement that the data required is currently collated in multiple formats and tools, that there is duplication and double-handling in many cases, and inconsistent quality of information captured.
+There is an appetite among all of the inspection teams to leverage PowerBI for reporting and an acknowledgement that the data required is currently collated in multiple formats and tools, that there is duplication and double-handling in many cases, and inconsistent quality of information captured.
+
+Key Performance Indicators are in place for some but not all inspection teams, and the indicators that are in place vary from being focused on individual inspector performance (e.g. number of inspections to be completed in a given period) to having more of a focus on the percentage of FBOs on specified inspection frequencies to be visited.
+
+While basic information such as the numbers of FBOs in scope can be found relatively easily, the reactive nature of inspection scheduling (where the outcome of an inspection determines follow up action and future visit frequencies) makes it very difficult to pin down the full scope and scale of inspections across all three areas and to design a way to monitor and measure all aspects of the service. At present, this is compounded by the leveraging of inspectors between teams to back-fill part-time roles and the challenge of prioritising one inspection service over another on any given day when there is changed or increased demand.
 
 ### Dairy
 
@@ -8,7 +12,7 @@ There is no formal monitoring and measurement approach for Dairy Hygiene Inspect
 
 Effective monitoring and measurement on the number of visits and outcomes of inspections is made more difficult by the proliferation of places where information is stored and maintained.
 
-The Change & Business Implementation team does not currently provide or support any data analysis or reporting for the Dairy Hygiene Inspection team although some initial discussions and attempts to obtain the data required for dairy hygiene service reporting have taken place. Further work is on hold, partly pending the outcome of this discovery.
+The Change & Business Implementation team does not currently provide or support data analysis or reporting for the Dairy Hygiene Inspection team although some initial discussions and attempts to obtain the data required for dairy hygiene service reporting have taken place. Further work is on hold, partly pending the outcome of this discovery.
 
 Some limited data on dairy inspections can be leveraged via the charging process. Currently the dairy hygiene team produces a spreadsheet to record raw cows drinking milk sampling visits which is uploaded to an Oracle invoicing system.
 
