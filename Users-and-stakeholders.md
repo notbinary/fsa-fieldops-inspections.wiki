@@ -55,7 +55,13 @@ INSERT TABLE
 INSERT TABLE
 
 **External stakeholders**
-INSERT TABLE
+| Stakeholder 	| Role 	| Influence/Objective 	|
+|-------------------	|----------------------------------------------------------------------------------------	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+| FBO 	| Operates one or more food business types.<br>Operates in dairy, meat, or wine sectors. 	| Main player in compliance/non-compliance with regulations.<br>Creates demand for inspection services.<br>Response to enforcements determines future inspection need. 	|
+| Defra 	| Policy holder for wine standards and related<br>regulations. 	| Policy decisions inform or drive inspection planning and<br>scheduling.<br>Informs the inspection services delivered by Field Operations. 	|
+| Trading Standards 	| Conducts its own food standards inspections. 	| Trading Standards inspection outcome can determine FSA scheduling.<br>Contributes to the wider inspection experience of FBOs. 	|
+| HMRC 	| Oversees revenue from import/export and trade.<br>Conducts its own inspections. 	| HMRC inspection outcome can disrupt or determine FSA scheduling.<br>Contributes to the wider inspection experience of FBOs. 	|
+| Wine GB 	| Industry body for grape growers and winemakers. 	| Enables information and knowledge-sharing.<br>Communication channel between the FSA/Defra and industry.<br>Contributes to the working experience of FBOs. 	|
 
 ***
 
