@@ -36,6 +36,12 @@ INSERT TABLE
 | FSA Finance / Revenue & Accounting 	| Manages charging for inspection services. 	| Depends on accurate and timely data for charging.<br>Contributes to the FSA relationship with FBOs. 	|
 
 **External stakeholders**
+| Stakeholder 	| Role 	| Influence / Objective 	|
+|-----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------------------	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+| FBO 	| Operates one or more food business types.<br>Operates in dairy, meat, or wine sectors. 	| Creates demand for inspection services.<br>Main player in compliance/non-compliance with regulations.<br><br>Response to enforcements determines future inspection need. 	|
+| Eville & Jones 	| Provides meat hygiene inspector resource.<br>Provides official veterinarian resource.<br>Will provide dairy inspector resource.<br>(from April 2020). 	| Enables Field Operations to deliver inspections.<br>Facilitates resource management and responds to demand.Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
+| Local Authority 	| Conducts meat hygiene inspections.<br>Can be part-time UAI inspector.<br>Can be part-time dairy inspector (April 2020). 	| Delivers inspections in the field.<br>Contributes to the wider inspection experience of FBOs. 	|
+| Red Tractor Assurance 	| Provides food standards assurance.<br>Conducts its own food standards inspections. 	| Red Tractor inspection outcome can determine FSA scheduling.<br>Contributes to the wider inspection experience of FBOs. 	|
 
 ### Wine
 
