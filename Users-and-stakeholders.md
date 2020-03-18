@@ -64,7 +64,14 @@ Stakeholders who support or have an interest in more than one inspection area ar
 ### Wine
 
 **Internal stakeholders**
-INSERT TABLE
+| Stakeholder 	| Role 	| Influence / Objective 	|
+|------------------------------------	|-------------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------	|
+| Wine Standards Inspection Lead | Manages WSI team. <br> | Ensures inspection resource requirements are managed. <br> Works with industry and other agencies.	|
+| Wine Standards Inspector | Conducts wine standards inspections. 	| Delivers inspections in the field.<br>Contributes to the FSA/Defra relationship with FBOs. 	|
+| Wine Standards Assistant 	| Conducts low-risk wine standards inspections.| Delivers inspections in the field.<br>Contributes to the FSA/Defra relationship with FBOs. 	|
+| Field Operations* 	| Broader team of inspection and support services. 	| Delivers the FSA food safety remit.<br>Enables inspection teams. 	|
+| FSA Legal* 	| Provides legal oversight and guidance. 	| Provides technical expertise.<br>Ensures FSA operates to the correct legal frameworks.<br><br>Facilites inspection and related work. 	|
+| FSA IT / FSA Digital*	| Provides technology solutions and support. 	| Enables Field Operations.<br>Facilitates inspections with technical solutions. 	|
 
 **External stakeholders**
 | Stakeholder 	| Role 	| Influence/Objective 	|
