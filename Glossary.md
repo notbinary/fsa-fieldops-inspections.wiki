@@ -12,7 +12,8 @@
 | CLS | | *Referenced in [UAI Checklist](https://drive.google.com/open?id=1DtbUU8CFEOiwjA-1_iCMYXaZ7P74oOAh)* |
 | CMHI | Contract Meat Hygiene Inspector | Inspector supplied by Service Delivery Partner. See [Users and Stakeholders](users-and-stakeholders). |
 | COV | Contract Official Veterinarian | Vet supplied by Service Delivery Partner. See [Users and Stakeholders](users-and-stakeholders). |
-| DH# | Dairy Hygiene artefact | DH1:<br />DH2:<br />DH3:<br />DH10: |
+| CPH | County Parish Holding number | A reference number for farms. Not generally used as there are overlaps and multiples |
+| DH# | Dairy Hygiene form or artefact | See [Dairy Tooling guide|dhi-process-and-task-flow#inspect] |
 | EAF | Extended Audit Frequency | Extended period granted to FBOs who consistently audit well, reducing visit frequency.  Reference: MOC 5.3.3. |
 | EMC | Electronic Movement Controls | Used in Wine inspections. Can be used to hold / prevent traffic of wine that has infringement. Physical versions are also used for Temporary Movement Controls and Prohibition Notivce. |
 | Enforcement |  |  |
