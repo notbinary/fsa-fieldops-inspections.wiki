@@ -79,3 +79,8 @@ The "Job to be done" column holds the steps within each stage. E.g. during the *
 |                     |                             |                                               |                                                          | Wine Standards Inbox                                     |
 |                     | **_Timesheets/expenses_**         |                                               | Timesheets                                               | MS Access > Activity tab                                 |
 |                     |                             |                                               |                                                          | iHR                                                      |
+
+## Duplication of effort throughout services
+We have observed that there are clear duplications among processes, effort and data handling across all three services of inspections. Where these duplications are occurring we have heard pain points from users. As well as this it is creating more work than should be necessary.
+
+The reasons these duplications of work are occurring is due to a lack of trust in the systems and tools not working correctly or being connected. We heard from the Wine team that they are almost doubling their work by storing and referencing information in a few different systems. Due to a system failure on the S drive, users have lost trust in the systems. And so, they are now saving work on the Microsoft Access Wine Database as well as the shared N drive.
