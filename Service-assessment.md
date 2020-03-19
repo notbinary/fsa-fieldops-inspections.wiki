@@ -104,13 +104,13 @@ No food business operators, scheme operators or other government agencies were c
 The customer perspective is unknown, and the customer approach is undefined. The FSA should define how it wants to position its relationship with Food Business Operators. This will fundamentally influence how - and how consistently - the inspection service is delivered on the ground, and also inform what tools and metrics are needed to support case management, guidance, helpdesk communication, customer intelligence (such as plant profiles) and other elements that affect service user experience. 
 
 
-## **Identify the key service challenges and opportunities for better meeting user needs**
+## Identify the key service challenges and opportunities for better meeting user needs
 
 **_For example: what are the principle elements that need solving, what could improve the user experience, efficiencies, customer satisfaction improvements, cost-benefit to change_**
 
 **Team score**: Met/Partially met/Did not meet
 
-Team observations
+### Team observations
 
 #### Something the team did well
 
@@ -127,13 +127,13 @@ Any forward implementation strategy will be constrained by digital maturity with
 The key service challenge is not going to be solved by new tooling or technology. Each inspection domain operates autonomously. This gives freedom to solve problems and deliver the service, but results in increasingly divergent practice. The current model of shared resourcing (reliant as it is on meat hygiene inspectors) to fulfil core activities frustrates delivery of wine and dairy inspection. Addressing the operational positioning of inspections (by bringing it under a single leadership) and the resourcing conundrum (by protecting inspector time and ensuring balanced team structures) is going to be essential for building a flexible streamlined inspection service.
 
 
-## **Identify key areas of focus for the next phase of work**
+## Identify key areas of focus for the next phase of work
 
 **_For example: a part of the service that could cause particular pain or be difficult, or needs delving into in more depth to adequately understand. Indeed, whether further work is actually needed._**
 
 **Team score**: Met/Partially met/Did not meet
 
-Team observations
+### Team observations
 
 #### Something the team did well
 
@@ -149,7 +149,7 @@ The backlog focuses on process and technology actions that the FSA should consid
 
 
 
-## **Demonstrate how the team has worked together using agile methods and the learning from this**
+## Demonstrate how the team has worked together using agile methods and the learning from this
 
 **_How did you work together, in particular, how you engaged the business and stakeholders. How have you adapted as you learned more._**
 
