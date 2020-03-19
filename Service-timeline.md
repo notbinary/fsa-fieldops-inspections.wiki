@@ -1,7 +1,4 @@
-
-Insert timeline graphic from Google Drive https://drive.google.com/open?id=13iLaiXGgWfEKSB9a8YzF-Sm_S-DR-j2V
-
-[Google Drive](https://drive.google.com/open?id=13iLaiXGgWfEKSB9a8YzF-Sm_S-DR-j2V)
+[![](uploads/service-timeline.png)](uploads/service-timeline.png)
 
 ## Understand the service timeline
 
