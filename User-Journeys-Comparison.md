@@ -1,1 +1,2 @@
-Insert journey map of 3 strands compared
+[![](uploads/pdf/20200318_user-journey_comparison_001.jpg)](uploads/pdf/20200318_user-journey_comparison.pdf)
+

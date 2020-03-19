@@ -30,7 +30,7 @@ The majority of opportunities revolve around these core principles:
 
 Forward planning of upcoming inspection targets (typically annually with interim refreshes).
 
-### Standardise FBO Profiles  
+### Standardise FBO profiles  
 
 ### Standardise allocations data model  
 
@@ -112,4 +112,4 @@ Carrying out service delivery admin and operational reporting.
 
 ### Standardise effort and cost logging  
 
-### Standardise inspection MI across domains  
+### Standardise inspection management information across domains  
