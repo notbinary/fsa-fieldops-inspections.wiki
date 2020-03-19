@@ -39,6 +39,11 @@ The service blueprint picks out the constraints at a 'jobs to be done' level. Th
 | ------------------------------------------------------------ |
 | The Manual for Official Controls (MOC) plays a central role in Field Ops inspections. It is to the credit of the teams that it is consistently seen as the central source of truth for delivering inspections within the scope of the required regulations. Management and maintenance of the MOC is a major constraint. This is a known known. |
 
+**Aligning the service with a 'Farm to Bottle', 'Farm to Plate', 'Vineyard to Glass' timeline**
+| Service Analysis                                             |
+| ------------------------------------------------------------ |
+| Field Ops inspections in all three domains are part of much longer food safety chains from the original source (a dairy farm, a livestock farm or a vineyard) to the point where someone consumes the product. There is a complex set of complementary and competing checks along the way conducted by the FSA in places as well as a host of other agencies, trade bodies, and assurance schemes. There is an interplay between these checks and often a need to coordinate visits and/or share information to inform one another. There is no clear view at a service level of the timeline from a food type perspective. Teams know who else is involved and who they need to engage with but it is very difficult to quickly pick out where the FSA fits in the bigger workflow and which agency takes priority at any given time. This is probably a known known.  |
+
 **Service Delivery Partner involvement - April 2020 onwards**
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
