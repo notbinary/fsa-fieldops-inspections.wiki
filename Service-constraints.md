@@ -19,6 +19,11 @@ Constraints could be:
 | ------------------------------------------------------------ |
 | The work of the Ops Transformation Programme is a known known. It plays an important part in determining the future state of inspections. It is important that this broad and deep review aligns with ongoing initiatives at a more local, team level in Field Operations to avoid duplication of effort or risk of missed opportunities to leverage good practice and solutions. |
 
+**Local initiatives**
+| Service Analysis                                             |
+| ------------------------------------------------------------ |
+| Each team has a number of local initiatives in progress. Some of these are specifically targeted at improving team dynamics and ways of working, or tackling specific pain points. At the same time there are a number of IT-related projects tackling similar issues but working in apparent isolation from each other. It is not clear how initiatives are triggered and subsequently progressed and tracked, or how to leverage learnings across all of the inspection teams which would be a key benefit for operating inspections as a service.|
+
 **Service Delivery Partner involvement - April 2020 onwards**
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
