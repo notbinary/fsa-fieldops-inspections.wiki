@@ -24,6 +24,16 @@ Constraints could be:
 | ------------------------------------------------------------ |
 | Each team has a number of local initiatives in progress. These are a known unknown. Some of these are specifically targeted at improving team dynamics and ways of working, or tackling specific pain points. At the same time there are a number of IT-related projects tackling similar issues but working in apparent isolation from each other. It is not clear how initiatives are triggered and subsequently progressed and tracked, or how to leverage learnings across all of the inspection teams which would be a key benefit for operating inspections as a service.|
 
+**FSA IT/Digital initiatives**
+| Service Analysis                                             |
+| ------------------------------------------------------------ |
+| Some of the local initiatives mentioned above have either been triggered by or have engaged with IT and FSA Digital. These technology projects are a known unknown because it is not clear that the output is designed to be leveraged across other inspection teams or simply to manage specific pain points. On a positive note, they are aligned with some of the ideas to be tested that were captured in the Ops Transformation programme interim model. |
+
+**Initiatives out of sync**
+| Service Analysis                                             |
+| ------------------------------------------------------------ |
+| The Ops Transformation programme interim model presented in 2018/19 outlines a sequence of actions to map processes and procedures before moving to a phase of testing out ideas. Some of these ideas seem to have been put into play by other teams, but before the broader mapping and research has been completed (or even started). This is a known known. It creates a risk of duplicating effort and reinforcing the current silo ways of working. |
+
 **Service Delivery Partner involvement - April 2020 onwards**
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
