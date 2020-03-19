@@ -1,4 +1,4 @@
-These recommendations should be considered in light of the approaches set out by [discovery learnings](learnings-and-actions) and suggested [technology strategy](technology-recommendations): 
+These recommendations should be considered in light of the approaches set out by [discovery learnings](learnings-and-actions: 
 1. [Define customer relationship and strategy](#recommendation-1)
 2. [Appoint Head of Inspections Delivery](#recommendation-2)
 3. [Map out programme priorities in strategic context](#recommendation-3)
