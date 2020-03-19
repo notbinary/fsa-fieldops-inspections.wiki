@@ -12,6 +12,8 @@ Constraints could be:
 
 ## Identified service constraints
 
+The service blueprint picks out the constraints at a 'jobs to be done' level. The following section outlines the broader constraints on managing inspections as a service.
+
 **Ops Transformation Programme**
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
