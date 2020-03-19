@@ -1,5 +1,3 @@
-**WORK IN PROGRESS 19/03/2020**
-
 ## Understand service constraints
 
 Service constraints are factors that should be taken into consideration when designing, operating and improving workplace planning for meat plant inspections.
@@ -14,10 +12,32 @@ Constraints could be:
 
 ## Identified service constraints
 
+The service blueprint picks out the constraints at a 'jobs to be done' level. The following section outlines the broader constraints on managing inspections as a service.
+
 **Ops Transformation Programme**
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
 | The work of the Ops Transformation Programme is a known known. It plays an important part in determining the future state of inspections. It is important that this broad and deep review aligns with ongoing initiatives at a more local, team level in Field Operations to avoid duplication of effort or risk of missed opportunities to leverage good practice and solutions. |
+
+**Local initiatives**
+| Service Analysis                                             |
+| ------------------------------------------------------------ |
+| Each team has a number of local initiatives in progress. These are both a known known and a known unknown. Some of these are specifically targeted at improving team dynamics and ways of working, or tackling specific pain points. At the same time there are a number of IT-related projects tackling similar issues but working in apparent isolation from each other. It is not clear how initiatives are triggered and subsequently progressed and tracked, or how to leverage learnings across all of the inspection teams which would be a key benefit for operating inspections as a service. This risks duplication of time and effort, and could enable rather than discourage silo ways of working.|
+
+**FSA IT/Digital initiatives**
+| Service Analysis                                             |
+| ------------------------------------------------------------ |
+| Some of the local initiatives mentioned above have either been triggered by or have engaged with IT and FSA Digital. These technology projects are a known unknown because it is not clear that the output is designed to be leveraged across other inspection teams or simply to manage specific pain points. On a positive note, they are aligned with some of the ideas to be tested that were captured in the Ops Transformation programme interim model. |
+
+**Initiatives out of sync**
+| Service Analysis                                             |
+| ------------------------------------------------------------ |
+| The Ops Transformation programme interim model presented in 2018/19 outlines a sequence of actions to map processes and procedures before moving to a phase of testing out ideas. Some of these ideas seem to have been put into play by other teams, but before the broader mapping and research has been completed (or even started). This is a known known. It creates a risk of duplicating effort and reinforcing the current silo ways of working. |
+
+**Importance of the Manual for Official Controls**
+| Service Analysis                                             |
+| ------------------------------------------------------------ |
+| The Manual for Official Controls (MOC) plays a central role in Field Ops inspections. It is to the credit of the teams that it is consistently seen as the central source of truth for delivering inspections within the scope of the required regulations. Management and maintenance of the MOC is a major constraint. This is a known known. |
 
 **Service Delivery Partner involvement - April 2020 onwards**
 | Service Analysis                                             |
