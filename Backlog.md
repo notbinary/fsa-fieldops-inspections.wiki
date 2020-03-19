@@ -1,5 +1,3 @@
-[Themes](Themes)
-
 A backlog of options are presented below for each of the key inspection lifecycle stages. They are based on the following actions:
 
 * **Extend:** build on existing good practice and share what works across inspection domains
