@@ -1,88 +1,83 @@
 These recommendations should be considered in light of the approaches set out by [discovery learnings](learnings-and-actions) and suggested [technology strategy](technology-recommendations): 
-1. [Recommendation 1](#recommendation-1)
-2. [Recommendation 2](#recommendation-2)
-3. [Recommendation 3](#recommendation-3)
+1. [Define customer relationship and strategy](#recommendation-1)
+2. [Appoint Head of Inspections Delivery](#recommendation-2)
+3. [Map out programme priorities in strategic context](#recommendation-3)
 
-## Recommendation 1
-
-***Headline action***
-
-1. Action
-2. Action
+## <a name="recommendation-1">Define customer relationship and strategy</a>
 
 ### Goals 
 
-*"Headline goal"* 
+*"consistent user experiences"*
 
-* Note 
-
-* Note
+* set a clear tone 
+* define common approach 
+* clear steer for service development programme
 
 ### Constraints 
 
-* Constraint
+* Not just inspections - spans value chain
+* Include FBOs, supply chain and agency partners
 
-* Constraint
+### Notes
 
-### Priorities
+* **Define expectations and positioning**
+  * inbound and outbound 
+* **Informs strategy and approach for**
+  * CRM and case management 
+  * contact channels (systems and operations)
+  * gathering and maintaining customer intelligence
+  * FBO profiles 
+  * tone and delivery of guidance 
 
-**First action** to 
-
-* objective
-* objective
-
-## Recommendation 2
-
-***Headline action***
-
-1. Action
-2. Action
+## <a name="recommendation-2">Appoint Head of Inspections Delivery</a>
 
 ### Goals 
 
-*"Headline goal"*
+**"provide service leadership and ownership"*
 
-* Note 
-
-* Note
+* strategic role
+* decision-making authority
+* across inspection areas
 
 ### Constraints 
 
-* Constraint
+* existing operational silos and leadership structure
 
-* Constraint
+### Notes
 
-### Priorities
+Key responsibilities 
 
-**First action** to 
+- communicate clear service vision
+- implement customer strategy
+- lead service transformation programme
+- ensure operational alignment
+- support technical leadership (including MOC / operational guidance)
+- ‘product own’ inspections platforms
 
-* objective
-* objective
 
-## Recommendation 3
-
-***Headline action***
-
-1. Action
-2. Action
+## <a name="recommendation-3">Map out programme priorities in strategic context</a>
 
 ### Goals 
 
-*"Headline goal"* 
+*"coherent service development strategy”"* 
 
-* Note 
-
-* Note
+* Keep mission focus and clarity across long-term programme
+* Transform, don’t disrupt
 
 ### Constraints 
 
-* Constraint
+* Variable digital maturity 
+* Tactical pressures
 
-* Constraint
+### Notes
 
-### Priorities
-
-**First action** to 
-
-* objective
-* objective
+* Align backlog priorities to 
+  * vision operating model 
+  * transformation review 
+  * customer strategy
+* Define prioritisation principles
+  * capacity and dependencies
+  * consistency and fairly
+* Develop and communicate the story of change 
+  * set expectations
+  * share progress and impact
