@@ -17,16 +17,21 @@ Constraints could be:
 **Ops Transformation Programme**
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
-| The work of the Ops Transformation Programme plays an important part in determining the future state of inspections. It is important that this broad and deep review aligns with ongoing initiatives at a more local, team level in Field Operations to avoid duplication of effort or risk of missed opportunities to leverage good practice and solutions. |
+| The work of the Ops Transformation Programme is a known known. It plays an important part in determining the future state of inspections. It is important that this broad and deep review aligns with ongoing initiatives at a more local, team level in Field Operations to avoid duplication of effort or risk of missed opportunities to leverage good practice and solutions. |
 
-**Manage legislation, policy & business rules**|  
+**Service Delivery Partner involvement - April 2020 onwards**
+| Service Analysis                                             |
+| ------------------------------------------------------------ |
+| The new SDP contract implementation from April 2020 is a known known. This continues the involvement of Eville & Jones as the sole provider of contract meat hygiene inspector and official veterinarian resource. It also extends that to providing dairy hygiene inspectors with an agreed 10% of dairy inspections being allocated to them to develop and maintain skills. This adds to the complex variables that inform the planning and scheduling of meat and dairy inspections. It also requires coordination of data capture, report creation, and information sharing where inspections are conducted by either FSA inspectors, or contract inspectors, or a mix of both. |
+
+**Legislation, policy & business rules**|  
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
 | Legislation cannot be changed in the short-term and is not a viable way of driving continuous improvement. |
 | Policy and business rule revisions at the FSA level (or Defra for Wine Standards) could, and are, undertaken where required. These must be interpreted and communicated to Field Operations and those involved in inspections in a way that avoids ambiguity and misunderstanding. |
 | Changes to policy, process and procedures can be achieved in a shorter timeframe than updating legislation. It is still not a simple undertaking as multiple industry bodies and/or stakeholders must be involved. |
-
+| It is also worth noting that during this discovery, the UK left the European Union and entered an agreed 12 month withdrawal transition period. While EU legislation is expected to be transposed to the UK statute book, there is a known unknown as to how food safety regulations may change. This has been further compounded by the subsequent global Coronavirus outbreak and shift in domestic and international attention. |
 
 
 
