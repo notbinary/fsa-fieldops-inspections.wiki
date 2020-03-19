@@ -7,12 +7,9 @@ Food Standards Agency, York. 19 March 2020. [Supporting presentation](https://dr
 5. [Identify key areas of focus for the next phase of work](#identify-key-areas-of-focus-for-the-next-phase-of-work)
 6. [Demonstrate how the team has worked together using agile methods and the learning from this](#demonstrate-how-the-team-has-worked-together-using-agile-methods-and-the-learning-from-this)
 
-
-
 References:
 
 * [Service Blueprint](service-blueprint)
-
 * [User Journey Comparison](user-journeys-comparison)
 
 ***
