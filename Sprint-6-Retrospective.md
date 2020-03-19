@@ -1,4 +1,4 @@
-## (Sprint Dates)
+## 2-6 Mar 2020
 
 [![Sprint # Retrospective board](uploads/retro/retro-6.png)](uploads/retro/retro-6.png)
 
