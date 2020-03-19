@@ -32,6 +32,11 @@ Constraints could be:
 | ------------------------------------------------------------ |
 | The Ops Transformation programme interim model presented in 2018/19 outlines a sequence of actions to map processes and procedures before moving to a phase of testing out ideas. Some of these ideas seem to have been put into play by other teams, but before the broader mapping and research has been completed (or even started). This is a known known. It creates a risk of duplicating effort and reinforcing the current silo ways of working. |
 
+**Importance of the Manual for Official Controls**
+| Service Analysis                                             |
+| ------------------------------------------------------------ |
+| The Manual for Official Controls (MOC) plays a central role in Field Ops inspections. It is to the credit of the teams that it is consistently seen as the central source of truth for delivering inspections within the scope of the required regulations. Management and maintenance of the MOC is a major constraint. This is a known known. |
+
 **Service Delivery Partner involvement - April 2020 onwards**
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
