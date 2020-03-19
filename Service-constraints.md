@@ -1,5 +1,3 @@
-**WORK IN PROGRESS 19/03/2020**
-
 ## Understand service constraints
 
 Service constraints are factors that should be taken into consideration when designing, operating and improving workplace planning for meat plant inspections.
