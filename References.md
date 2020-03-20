@@ -20,7 +20,7 @@
 ## Operations
 | Reference                                                    | Notes                                                        | Source        |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------- |
-| [**Field Management Structure (Jul 2019)**](https://drive.google.com/open?id=0B6IdcCb61lJ1RjBha2lQWldzcGpSSzJydjBMVEdaTGxXM0VF) | Staffing list and contact details for Field Ops managers across regions (including UAI Inspectors), plus Wine Inspection Team, CBI, National Leads | Field Ops CBI |
+| [**Field Management Structure (Jan 2020)**](https://drive.google.com/open?id=0B5q91glaCaJeTkk2RUdRR2MwY0VHWGR5R0N5Y0Rfem8yNUxF) | Staffing list and contact details for Field Ops managers across regions (including UAI Inspectors), plus Wine Inspection Team, CBI, National Leads | Field Ops CBI |
 | [**Glossary & Timesheet Hierarchy** v2](https://drive.google.com/open?id=0B6IdcCb61lJ1SHNBUzhNQ053dXpJSHlzazNfcTFtTllERXZN) | FBO and staffing breakdown, user roles, Field Ops organisation structure, map of areas and clusters | Field Ops CBI |
 | [Operation Assurance SLA and Contract Guide](https://drive.google.com/open?id=19pxVnYnRU-RqLjs03VQK-O5JZTvwckEO) | Delivery basis and expectations for various services that the FSA undertakes or contracts out as part of its official controls remit, as well as on behalf of Other Government Departments. | SLA Team      |
 
