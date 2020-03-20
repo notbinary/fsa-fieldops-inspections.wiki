@@ -51,6 +51,12 @@ The service blueprint picks out the constraints at a 'jobs to be done' level. Th
 | Although some sections of the MOC contain flow diagrams, there does not appear to be a consistent approach to whether a flow diagram is required and to what level. <br><br>From an inspections as a service perspective, there is an absence of a process library which makes it more difficult to match user pain points with specific points in a broader workflow and to pin point root causes and/or downstream impacts. This kind of analysis ends up relying on feedback and comments and may encourage local initiatives to resolve perceived pains. <br><br>Lack of a process library also impedes the ability to map and test changes to the workflow or to adapt workflow to accommodate variations between teams. |
 
 
+**Untracked time and goodwill**
+| Service Analysis                                             |
+| ------------------------------------------------------------ |
+| Time and effort to operate inspections as a service is something of a known unknown. There is no consistent or wholesale time tracking - timesheets are only used in dairy and meat where there is chargeable time for inspections.>br<br>There is a lot of goodwill across all teams to do what it takes to deliver inspections and associated work. This also covers team support and development activities. There is no real tracking of time to update documentation for example.<br><br>This makes it very difficult to extract a true cost for running inspections as a service. |
+
+
 **Aligning the service with a 'Farm to Bottle', 'Farm to Plate', 'Vineyard to Glass' timeline**
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
@@ -60,7 +66,7 @@ The service blueprint picks out the constraints at a 'jobs to be done' level. Th
 **Service Delivery Partner involvement - April 2020 onwards**
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
-| The new SDP contract implementation from April 2020 is a known known. This continues the involvement of Eville & Jones as the sole provider of contract meat hygiene inspector and official veterinarian resource. It also extends that to providing dairy hygiene inspectors with an agreed 10% of dairy inspections being allocated to them to develop and maintain skills. This adds to the complex variables that inform the planning and scheduling of meat and dairy inspections. It also requires coordination of data capture, report creation, and information sharing where inspections are conducted by either FSA inspectors, or contract inspectors, or a mix of both. |
+| The new Service Delivery Partner (SDP) contract implementation from April 2020 is a known known. This continues the involvement of Eville & Jones as the sole provider of contract meat hygiene inspector and official veterinarian resource.<br><br> It also extends that to providing dairy hygiene inspectors with an agreed 10% of dairy inspections being allocated to them to develop and maintain skills.<br><br> This adds to the complex variables that inform the planning and scheduling of meat and dairy inspections. While creating flexibility it, true demand for inspectors that is coming from teams working in silos obscures the overall resource requirement to fulfil inspection need. <br><br> It also requires coordination of data capture, report creation, and information sharing where inspections are conducted by either FSA inspectors, or contract inspectors, or a mix of both.<br><br>The SDP plays a critical role in delivering meat inspections and it is likely this will increasingly become the case in enabling dairy inspections in future. The leaning on contract inspectors to fill gaps blurs the ability to fully scope the size of workforce required and the true cost of operating inspections. |
 
 
 **Legislation, policy & business rules**|  
