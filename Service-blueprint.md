@@ -8,15 +8,13 @@ The blueprint addresses a service-level view; the user-level experience is addre
 
 The blueprint for Field Operations Inspections is split into three sections, each with a consistent layout (see [below](#blueprint-images) for visuals):
 
-* **Dairy Hygiene** ([pdf](uploads/pdf/20200312_blueprint_dairy.pdf) | [Google Drive](https://drive.google.com/open?id=1Z8RTAyLj8FyxWBM5sTa4shzFb5eVtU-M))
+* **Dairy Hygiene** PDF | [Google Drive](https://drive.google.com/open?id=1KfQPc8a40hGMZfM49zt14kHFOKNV0mel)
 
-* **Meat Hygiene** (UAI and Audit)  ([pdf](uploads/pdf/20200312_blueprint_dairy.pdf) | [Google Drive](https://drive.google.com/open?id=1ECU1zbA1z-T9JgegO1d8RWYPR5A1x-wo))
+* **Meat Hygiene** (UAI and Audit)  PDF | [Google Drive](https://drive.google.com/open?id=1RiVjKSycbp2s8OAJTLrHsvyhpRo_Jixb)
 
-* **Wine Standards**  ([pdf](uploads/pdf/20200312_blueprint_dairy.pdf) | [Google Drive](https://drive.google.com/open?id=1yu1A3ke_Z2m9MSrtc-smXkX1xpVOpktm))
+* **Wine Standards**  (PDF | [Google Drive](https://drive.google.com/open?id=1wX6rrc-PU_H42RNirvGAV9AHpbdJlh6Y)
 
-The **consolidated blueprint** is available in Google Sheets format:
-
-https://drive.google.com/open?id=1OslSNPH1nC7HE3IPYpeHy9ZUc4U4oVUPOsUSt_Q5yvc
+The **consolidated blueprint** is available in Google Sheets format: [Google Drive](https://drive.google.com/open?id=1OslSNPH1nC7HE3IPYpeHy9ZUc4U4oVUPOsUSt_Q5yvc)
 
 The blueprint shows three key elements to consider when putting together Field Ops Inspections as a service: service value chain; user journey stages; and service enabling components.
 
@@ -62,13 +60,13 @@ This means we can cross-reference factors across the lifecycle of the service an
 Select an image to download a zoomable PDF. 
 
 ### Dairy Hygiene
-[![Dairy Hygiene](uploads/pdf/20200312_blueprint_dairy_001.jpg)](uploads/pdf/dairy.pdf)
-https://drive.google.com/open?id=1Z8RTAyLj8FyxWBM5sTa4shzFb5eVtU-M
+INSERT IMAGE
+https://drive.google.com/open?id=1KfQPc8a40hGMZfM49zt14kHFOKNV0mel
 
 ### Meat Hygiene (UAI and Audit)
-[![Meat Hygiene (UAI and Audit)](uploads/pdf/20200312_blueprint_meat_001.jpg)](uploads/pdf/meat.pdf)
-https://drive.google.com/open?id=1ECU1zbA1z-T9JgegO1d8RWYPR5A1x-wo
+INSERT IMAGE
+https://drive.google.com/open?id=1RiVjKSycbp2s8OAJTLrHsvyhpRo_Jixb
 
 ### Wine Standards
-[![Wine Standards](uploads/pdf/20200312_blueprint_wine_001.jpg)](uploads/pdf/20200312_blueprint_wine.pdf)
-https://drive.google.com/open?id=1yu1A3ke_Z2m9MSrtc-smXkX1xpVOpktm
+INSERT IMAGE
+https://drive.google.com/open?id=1wX6rrc-PU_H42RNirvGAV9AHpbdJlh6Y
