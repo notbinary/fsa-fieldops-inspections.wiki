@@ -8,17 +8,17 @@
 
 - [Definition](service-definition) (including vision, goals and objectives)
 
-- [Experience map](service-blueprint) (including business process map and key system touchpoints)
+- [Service Blueprint](service-blueprint) 
 
 - [Metrics](volumes-and-metrics)
 
 - [Alignment](service-context) within business context
 
-- [Constraints](service-constraints) (including [policy and legislation](service-definition#))
+- [Constraints](service-constraints) (including [policy and legislation](service-context#governance-overview))
 
 **Users**
 
-- [Segments](users-and-stakeholders#user-segments) - see also [Stakeholders](users-stakeholders) 
+- [Segments](users-and-stakeholders#user-segments) - see also [Stakeholders](users-and-stakeholders) 
 - [Personas](User-needs#personas) 
 - [Journey map](user-journeys-comparison)
 
