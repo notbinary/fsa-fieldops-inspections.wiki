@@ -74,6 +74,11 @@ The service blueprint picks out the constraints at a 'jobs to be done' level. Th
 | ------------------------------------------------------------ |
 | The new Service Delivery Partner (SDP) contract implementation from April 2020 is a known known. This continues the involvement of Eville & Jones as the sole provider of contract meat hygiene inspector and official veterinarian resource.<br><br> It also extends that to providing dairy hygiene inspectors with an agreed 10% of dairy inspections being allocated to them to develop and maintain skills.<br><br> This adds to the complex variables that inform the planning and scheduling of meat and dairy inspections. While creating flexibility it, true demand for inspectors that is coming from teams working in silos obscures the overall resource requirement to fulfil inspection need. <br><br> It also requires coordination of data capture, report creation, and information sharing where inspections are conducted by either FSA inspectors, or contract inspectors, or a mix of both.<br><br>The SDP plays a critical role in delivering meat inspections and it is likely this will increasingly become the case in enabling dairy inspections in future. The leaning on contract inspectors to fill gaps blurs the ability to fully scope the size of workforce required and the true cost of operating inspections. |
 
+**Potential to view inspections with a case management lens is obscured**
+| Service Analysis                                             |
+| ------------------------------------------------------------ |
+| The silo nature of inspection delivery and the localised approach to supporting and enabling the work is obscuring the fact that many dispersed teams in Field Ops, Ops Assurance, CSU, and others are contributing to the case history of each FBO. This information could be leveraged to facilitate inspections as a service as well as enabling better business and technical support, but it is captured in different tools and formats and scattered across multiple repositories. Tracking who has done what, when and why is difficult and can result in overlaps in scheduling (particularly with UAI and Audit); duplication of data; disparity between information; and an inconsistent experience for the FBO.  |
+
 
 **Legislation, policy & business rules**|  
 
