@@ -1,10 +1,8 @@
 **Delivery**
 
 - [Key themes](themes)
-
 - [Prioritised recommendations](recommendations)
-
-- [Discovery pack]()
+- [Backlog](backlog)
 
 **Service**
 
@@ -12,7 +10,7 @@
 
 - [Experience map](service-blueprint) (including business process map and key system touchpoints)
 
-- [Metrics](volume-metrics)
+- [Metrics](volumes-and-metrics)
 
 - [Alignment](service-context) within business context
 
@@ -20,18 +18,14 @@
 
 **Users**
 
-- [Segments](User-needs#segments) - see also [Stakeholders](users-stakeholders) 
+- [Segments](users-and-stakeholders#user-segments) - see also [Stakeholders](users-stakeholders) 
 - [Personas](User-needs#personas) 
-- [User stories](User-stories)
-
-- [Journey map](User-journey)
+- [Journey map](user-journeys-comparison)
 
 - [Pain points and opportunities](Pain-points-and-opportunities) landscape 
 
 **Technology & Data**
 
-- [Current architecture](Technology-architecture)
-
-- [High-level data flows](Data-flows) (internal and external ecosystems)
-
-- Potential [common components](common-components)
+- [Tooling Comparison](Tooling-comparison)
+- Tool Flows: [dairy](dhi-process-and-task-flow), [meat (uai)](uai-process-and-task-flow), [wine](wine-process-and-task-flow)
+- [Information Flow](information-flow)
