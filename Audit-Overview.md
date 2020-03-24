@@ -1,6 +1,6 @@
-## Summary {#summary}
+## Summary
 
-### Digital Opportunities {#digital-opportunities}
+### Digital Opportunities 
 
 Streamline / standardise notes capture and recording
 
@@ -24,7 +24,7 @@ Improve retention / central storage
     *   audit reports have many photographs
     *   better to be able to link to an online repository for the report and supporting notes
 
-### Notable Issues / Risks {#notable-issues-risks}
+### Notable Issues / Risks
 
 *   Exports: Third country requests for audit reports and notes may not always be fulfilled
     *   risk to reputation
@@ -40,7 +40,7 @@ Improve retention / central storage
         *   restructuring / indexing underlying data tables and joins
 
 
-### iAuditor {#iauditor}
+### iAuditor 
 
 Selected features that serve Auditor user needs
 *   GPS via phone used to store location of site, which is presented as a map in establishment details 
@@ -55,7 +55,7 @@ Selected features that serve Auditor user needs
 
 
 
-## Tooling Reference: Inspection Cycle {#tooling-reference-inspection-cycle}
+## Tooling Reference: Inspection Cycle
 
 See also [Field Ops Inspection Comparison](https://docs.google.com/document/d/1GVIkZRvtrdy0E2-stY6mzyJTWzf6wK9aWUTikizcGNU/)
 
