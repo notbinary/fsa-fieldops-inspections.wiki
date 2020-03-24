@@ -2,24 +2,23 @@
 
 ### Digital Opportunities 
 
-Streamline / standardise notes capture and recording
+#### Streamline / standardise notes capture and recording
 
 *   Notes capture is foundational to the audit process: 
     *   without them, there is no report or evidence to support notices and corrective action plans
 *   Build these up as the auditor goes on the visit
     *   different plans have different layouts and optimal auditing/inspection routes
     *   entry sequence needs to be flexible rather than fixed to guidance form structure 
-
 *   Reduce the time to prepare 
     *   ahead of closing meeting and for report write-up after the visit
     *   eliminate the need to collate related notes that may otherwise be spread out because of the guidance form structure
     *   Improve how they are presented in closing meeting
 
-Improve retention / central storage
+#### Improve retention / central storage
+
 *   Currently all evidence / notes are stored locally by individual auditors
     *   no access to these if an auditor leaves or is unavailable
     *   not possible to verify or enforce legal retention policy
-
 *   Email system doesn’t support large attachments
     *   audit reports have many photographs
     *   better to be able to link to an online repository for the report and supporting notes
