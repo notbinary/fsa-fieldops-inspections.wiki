@@ -1,4 +1,8 @@
-Food Standards Agency, York. 19 March 2020. [Supporting presentation](https://drive.google.com/open?id=1Z6-ceBTcQ04XF4OlqVtS2aI2YxnOFDuE4Af6ILO7oVE).
+Food Standards Agency, York. 19 March 2020. 
+
+Assessment Panel [Outcome](#outcome) | [Recommendations](#assessment-panel-recommendations) | [Observations](#assessment-panel-observations)
+
+Self-assessment
 
 1. [What was the initial problem you were asked to look into?](#what-was-the-initial-problem-you-were-asked-to-look-into)
 2. [Align stakeholders around the definition of the problem and recommendations](#align-stakeholders-around-the-definition-of-the-problem-and-recommendations)
@@ -11,9 +15,73 @@ References:
 
 * [Service Blueprint](service-blueprint)
 * [User Journey Comparison](user-journeys-comparison)
+* [Service Assessment](https://docs.google.com/document/d/1L1s1Y0OpwAwPS5oZmxz1OD7pcgAgaRpIPWoV9D98SqA/edit#heading=h.yu6oflnwpnmr)
+* [Supporting presentation](https://drive.google.com/open?id=1Z6-ceBTcQ04XF4OlqVtS2aI2YxnOFDuE4Af6ILO7oVE).
 
 ***
 
+## Assessment Panel
+
+### Outcome
+
+The Team delivered a strong Discovery fully meeting the standard. 
+
+The work the Team has done is rich and insightful and presents the FSA with powerful opportunities for positive service transformation.
+
+If this were a usual discovery, we would indeed recommend the service proceed to Alpha. But in this instance we recommend the service proceeds to more senior consideration of the findings and recommendations.
+
+### Assessment panel recommendations:
+
+- Ensure that Discovery recommendations are presented to appropriate senior leadership within the FSA for their due consideration. Given the nature of the principal recommendations, this is necessary to enable any of the recommendations to be taken further.
+- To enable the service transformation proposed within the Discovery, a Programme approach will be required encompassing business change, recruitment, and service design and development.
+- Introduction of strategic alignment to implement consistency was well-evidenced, however there was uncertainty from one key stakeholder relating to the ‘Head of Inspections’ recommendation. This recommendation may benefit from further articulation to help clarify the need to the prospective senior audience and inform progress.
+- Consider the inclusion of Audits within the scope of any future activity, as there are clear synergies that could be exploited.
+  - *Note: whilst audit didn’t have the same time on it as other areas, a tooling overview for the audit lifecycle, and summary recommendations for the service were completed.* 
+  - *The notes are in the [shared drive](https://drive.google.com/open?id=1upVEeT90ssSTp65uG9BYxhiO7ysMlaHRjNdIIRQc4n8), with [summary sections in the wiki](audit-summary) for easy access.*
+  - *The inspection framework outlined (Plan through Followup, plus Operate) is usefully applicable for audit across inspection services, and the recommendations for audit overlap and align with the general backlog.*
+- Ensure the customers are duly considered as a part of any future activity. Customer insight, pain points and needs may identify further potential opportunities for service improvements and efficiency. There may also be scope to include other inspection type services with whom these customers interact on a regular basis e.g. Defra Farm inspection services.
+- Consider exploring wider inspection models and technology. For example, there are multiple businesses that deploy people around the country and manage time and activity on the fly e.g. British Gas engineers. They have a portfolio of planned visits, but this must flex during the day in response to the realities of the actual specific job found on the site. Their operations and tooling may have many synergies with Inspections.
+- Expectation that all will be solved by Technology. There needs to be some expectation management for people and they need to be involved in this. Risk of building, handing over and then a fall back to tried and tested methods.
+- Amy-Kate integrated well into the team and found working with the team a great learning exercise. However, the experience has shown that whilst it is possible to work remotely to a co-located team, it is not optimal. This needs consideration in future Discoveries as to how best to integrate FSA staff into a team.
+- Note that the team have effectively been working backwards in their sequencing - started off looking at timesheeting and have been working back through various activities since. There are  reasons to look at Approvals next, as this is the first touchpoint for many businesses into the whole remit of Operations activities.
+- Review the portfolio of Discoveries completed by Not Binary to draw together an overarching picture of FSA services and business. Identify trends, patterns and opportunities that may emerge from this helicopter view.
+
+### Assessment panel observations
+
+Another excellent piece of Discovery from this team. The work they have done across Operations is insightful and presents the FSA with powerful opportunities for positive service transformation. Even more so, they have built a colourful and rich picture of the existing service which as they build their understanding and join the jigsaw of service pieces presents even more opportunities.
+
+It was clear that the initial scope and timescale for the Discovery was challenging. This has resulted in some compromises, but this does not devalue the quality.
+
+For example, audit was not included in the scope, but the work has shown there is a strong synergy. There were no customer interviews, so whilst the Discovery provides in-depth insight into the FSA operation, the customer interaction with the service will likely require further insight.
+
+The recommendations are clearly focused at the service design. Technology change may help, but the key to service transformation is structural alignment and behavioural change.
+
+The team did a good, thorough job, working with a wide-range of stakeholders on a wide scope of work within the timeframe, and they have captured strong evidence to support their recommendations.
+
+The omission of audits is potentially a missed opportunity as it maps well to the other aspects and may have drawn in additional stakeholders with different requirements – whilst appreciating the time factors, this should be considered for inclusion in any work going forward
+
+Recommendations are at a high-level and this is suggested as a pre-cursor to any changes (e.g. technology changes) local to a particular process. For example, consider whether some inspections should even be within scope, not just of this programme, but even the FSA e.g. wine is very different inspections model.
+
+Things the team did well:
+
+- Clear that a broad range of stakeholders had been engaged and were involved with the work
+- Presented and demonstrated alongside some of the key stakeholders
+- Clear consideration of the various stakeholders within field ops for a fairly wide scope of work
+- Identified a wider issue across the different processes rather than just focussing on issues within each (e.g. technology changes)
+- Brought out the local innovation that is present within the field to solve gaps and weaknesses in existing process and systems
+- Technology issues and interactions were still captured and documented
+- Clear recommendations for both Field Ops (around managing the processes together) and IT / Digital (providing services that work together) required for improvements to be possible
+
+Possible gaps:
+
+- Food Business Operators / external stakeholders (though this was identified by the team)
+- Back-office / system administrators were considered but not spoken with directly due to time / prioritisation considerations
+- Audits were not included, and relevant stakeholders with aligning processes may have been missed
+- There are other aspects to these processes that may need to be included or at least considered before the next of phase of work should begin (e.g. approvals / registrations processes for the business being inspected)
+
+
+
+---
 
 ## What was the initial problem you were asked to look into?
 
