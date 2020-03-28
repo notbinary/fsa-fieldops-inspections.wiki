@@ -16,7 +16,7 @@ References:
 * [Service Blueprint](service-blueprint)
 * [User Journey Comparison](user-journeys-comparison)
 * [Service Assessment](https://docs.google.com/document/d/1L1s1Y0OpwAwPS5oZmxz1OD7pcgAgaRpIPWoV9D98SqA/edit#heading=h.yu6oflnwpnmr)
-* [Supporting presentation](https://drive.google.com/open?id=1Z6-ceBTcQ04XF4OlqVtS2aI2YxnOFDuE4Af6ILO7oVE).
+* [Supporting presentation](https://drive.google.com/open?id=1Z6-ceBTcQ04XF4OlqVtS2aI2YxnOFDuE4Af6ILO7oVE)
 
 ***
 
@@ -30,7 +30,7 @@ The work the Team has done is rich and insightful and presents the FSA with powe
 
 If this were a usual discovery, we would indeed recommend the service proceed to Alpha. But in this instance we recommend the service proceeds to more senior consideration of the findings and recommendations.
 
-### Assessment panel recommendations:
+### Assessment panel recommendations
 
 - Ensure that Discovery recommendations are presented to appropriate senior leadership within the FSA for their due consideration. Given the nature of the principal recommendations, this is necessary to enable any of the recommendations to be taken further.
 - To enable the service transformation proposed within the Discovery, a Programme approach will be required encompassing business change, recruitment, and service design and development.
@@ -138,7 +138,7 @@ Establishing a single owner for inspections across the organisation can help dri
 
 ### Team observations
 
-#### Something the team did well**
+#### Something the team did well
 
 The team carried out weekly Show and Tells sessions to engage stakeholders around the broad scope of the discovery. These included Field Ops staff directly involved in Inspection activity, as well as other stakeholders ranging from Finance, Application Support and Data, through Operational Assurance and Ops Transformation. We have consulted broadly to understand the strategic and operational context in which inspections are carried out. The service blueprint review in Week 7 was effective in bringing the wide stakeholder community back together to validate and align around our findings. 
 

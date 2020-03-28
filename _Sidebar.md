@@ -15,7 +15,6 @@
 - [Findings](themes)
 - [Recommendations](recommendations)
 - [Backlog](backlog)
-- [Learnings and Actions](learnings-and-actions)
 - [Service Assessment](service-assessment)
 
 **Field Ops Inspection Service** 
