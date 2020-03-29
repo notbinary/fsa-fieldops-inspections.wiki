@@ -1,4 +1,4 @@
-Detailed user journey mapping of each inspection task flow has been mapped in the following locations for Dairy [Uploaded file](uploads/Journey_Mapping_-_Dairy_Inspection_.pdf)], Unannounced Inspections (UAI) [link] and Wine [link]. 
+Detailed user journey mapping of each inspection task flow has been mapped in the following locations for [Dairy](uploads/Journey_Mapping_-_Dairy_Inspection_.pdf), Unannounced Inspections (UAI) [link] and Wine [link]. 
 
 These individual and granular journeys were then reviewed and synthesised into the following user journey comparison. 
 
