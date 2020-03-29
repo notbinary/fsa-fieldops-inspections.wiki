@@ -18,4 +18,4 @@ _This image may be downloaded as a PDF for closer inspection._
 
 INSERT Analysis and pull out points from the show & tell deck here
 
-[![](uploads/Journey_Mapping_-_Dairy_Inspection_.pdf)](uploads/pdf/20200318_user-journey_comparison.pdf)
+[![](uploads/Journey_Mapping_-_Dairy_Inspection_.pdf)](uploads/Journey_Mapping_-_Dairy_Inspection_.pdf)
