@@ -12,10 +12,9 @@ _Differences_
 
 Comparison has been structured along the task flow steps (plan, schedule, prepare etc.) which are robustly consistent across each inspection journey.
 
-_This image may be downloaded as a PDF for closer inspection._
+_This image may be downloaded for closer inspection._
 
 [![](uploads/pdf/20200318_user-journey_comparison_001.jpg)](uploads/pdf/20200318_user-journey_comparison.pdf)
 
 INSERT Analysis and pull out points from the show & tell deck here
 
-[![](uploads/Journey_Mapping_-_Dairy_Inspection_.pdf)](uploads/Journey_Mapping_-_Dairy_Inspection_.pdf)
