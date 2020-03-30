@@ -5,7 +5,7 @@ For each stakeholder, their primary role in relation to inspections is listed. T
 
 Stakeholders who support or have an interest in more than one inspection area are marked with an asterisk(*).
 
-See also [User Segments & Personas](User Segments & Personas)
+See also [User Segments & Personas](#user-segments--personas).
 
 ### Dairy
 
