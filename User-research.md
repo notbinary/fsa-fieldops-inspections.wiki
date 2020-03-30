@@ -38,11 +38,11 @@ A user research script, or discussion guide, used for remote interviews can be f
 
 ### Research Schedule
 
+Discrete weeks for research were dedicated to each inspection strand.
+
 * Week 3 - Dairy Hygiene Inspectors
 * Week 4 - Unannounced Inspectors
 * Week 5 - Wine Inspectors
-
-Discrete weeks for research were dedicated to each inspection strand.
 
 Each week began with research (Monday, Tuesday, Wednesday) followed by team synthesis sessions on Thursdays and documentation on Fridays.
 
