@@ -99,6 +99,6 @@ These user roles are directly involved in tasks spanning planning, scheduling an
   
 These are the main candidates for user research. Research observations are synthesised into Personas
 
-[Personas](user-needs) for priority user segments are further elaborated with [user needs](user-needs). 
+[Personas](personas-and-user-needs#personas) for priority user segments are further elaborated with [user needs](personas-and-user-needs#user-needs). 
 
 [![User segments](uploads/user-segments.jpg)](uploads/user-segments.jpg)
