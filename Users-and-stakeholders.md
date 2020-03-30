@@ -9,7 +9,7 @@ See also [User Segments & Personas](#user-segments--personas).
 
 ### Dairy
 
-**Internal stakeholders**
+#### Internal stakeholders
 | Stakeholder 	| Role 	| Influence / Objective 	|
 |------------------------------------	|-------------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------	|
 | Dairy Hygiene Inspection Lead | Manages DHIs within a region. | Ensures inspection resource requirements are managed. <br> Supports DHIs in the field.	|
@@ -22,8 +22,8 @@ See also [User Segments & Personas](#user-segments--personas).
 | FSA IT / FSA Digital*	| Provides technology solutions and support. 	| Enables Field Operations.<br>Facilitates inspections with technical solutions. 	|
 | FSA Finance / Revenue & Accounting* 	| Manages charging for inspection services. 	| Depends on accurate and timely data for charging.<br>Contributes to the FSA relationship with FBOs. 	|
 
+#### External stakeholders
 
-**External stakeholders**
 | Stakeholder 	| Role 	| Influence/Objective 	|
 |-----------------------	|----------------------------------------------------------------------------------------	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
 | FBO 	| Operates one or more food business types.<br>Operates in dairy, meat, or wine sectors. 	| Main player in compliance/non-compliance with regulations.<br>Creates demand for inspection services.<br>Response to enforcements determines future inspection need. 	|
@@ -35,7 +35,7 @@ See also [User Segments & Personas](#user-segments--personas).
 
 ### Meat
 
-**Internal stakeholders**
+#### Internal stakeholders
 
 | Stakeholder 	| Role 	| Influence / Objective 	|
 |------------------------------------	|-------------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------	|
@@ -55,7 +55,7 @@ See also [User Segments & Personas](#user-segments--personas).
 | FSA IT / FSA Digital* 	| Provides technology solutions and support. 	| Enables Field Operations.<br>Facilitates inspections with technical solutions. 	|
 | FSA Finance / Revenue & Accounting* 	| Manages charging for inspection services. 	| Depends on accurate and timely data for charging.<br>Contributes to the FSA relationship with FBOs. 	|
 
-**External stakeholders**
+#### External stakeholders
 | Stakeholder 	| Role 	| Influence / Objective 	|
 |-----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------------------	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
 | FBO 	| Operates one or more food business types.<br>Operates in dairy, meat, or wine sectors. 	| Creates demand for inspection services.<br>Main player in compliance/non-compliance with regulations.<br><br>Response to enforcements determines future inspection need. 	|
@@ -65,7 +65,7 @@ See also [User Segments & Personas](#user-segments--personas).
 
 ### Wine
 
-**Internal stakeholders**
+#### Internal stakeholders
 | Stakeholder 	| Role 	| Influence / Objective 	|
 |------------------------------------	|-------------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------	|
 | Wine Standards Inspection Lead | Manages WSI team. <br> | Ensures inspection resource requirements are managed. <br> Works with industry and other agencies.	|
@@ -75,7 +75,7 @@ See also [User Segments & Personas](#user-segments--personas).
 | FSA Legal* 	| Provides legal oversight and guidance. 	| Provides technical expertise.<br>Ensures FSA operates to the correct legal frameworks.<br><br>Facilites inspection and related work. 	|
 | FSA IT / FSA Digital*	| Provides technology solutions and support. 	| Enables Field Operations.<br>Facilitates inspections with technical solutions. 	|
 
-**External stakeholders**
+#### External stakeholders
 | Stakeholder 	| Role 	| Influence/Objective 	|
 |-------------------	|----------------------------------------------------------------------------------------	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
 | FBO 	| Operates one or more food business types.<br>Operates in dairy, meat, or wine sectors. 	| Main player in compliance/non-compliance with regulations.<br>Creates demand for inspection services.<br>Response to enforcements determines future inspection need. 	|
@@ -96,7 +96,7 @@ The user segments identified for targeted research in this discovery cover the r
 * Inspection Team Leads
 
 These user roles are directly involved in tasks spanning planning, scheduling and preparing for inspections, conducting them, issuing enforcements and reporting on visits. They also encompass technical or team leadership and coordination.
-  
+
 These are the main candidates for user research. Research observations are synthesised into Personas
 
 [Personas](personas-and-user-needs#personas) for priority user segments are further elaborated with [user needs](personas-and-user-needs#user-needs). 
