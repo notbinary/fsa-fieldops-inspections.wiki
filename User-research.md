@@ -33,7 +33,7 @@ Site visits, as a secondary method, allowed us to observe in person the context 
 A user research script, or discussion guide, used for remote interviews can be found [here](uploads/User_Research_Script_-_Field_Ops_Inspections.pdf).
 
 ### Target Quotas
-
+![Uploaded file](uploads/Research_Targets_Quotas_and_Audience.png)
 | Dairy 	| UAI 	| Wine 	|
 |------------------------------------	|-------------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------	|
 | a | b | c 	|
