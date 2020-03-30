@@ -37,16 +37,7 @@ A user research script, or discussion guide, used for remote interviews can be f
 | Dairy 	| UAI 	| Wine 	|
 |------------------------------------	|-------------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------	|
 | a | b | c 	|
-| d | e 	| f 	|
-| Contract Dairy Hygiene Inspector <br> (from April 2020) 	| Conducts meat hygiene inspections.| Delivers inspections in the field.<br>Contributes to the FSA relationship with FBOs. 	|
-| Field Operations* 	| Broader team of inspection and support services. 	| Delivers the FSA food safety remit.<br>Enables inspection teams. 	|
-| Operations Assurance* 	| Group of teams providing process and business support. 	| Supports the delivery of the FSA food safety remit.<br>Enables activity approval. <br>Enables contract management. 	|
-| CSU* 	| Provides business support. 	| Facilitates inspection and related work. 	|
-| FSA Legal* 	| Provides legal oversight and guidance. 	| Provides technical expertise.<br>Ensures FSA operates to the correct legal frameworks.<br><br>Facilitates inspection and related work. 	|
-| FSA IT / FSA Digital*	| Provides technology solutions and support. 	| Enables Field Operations.<br>Facilitates inspections with technical solutions. 	|
-| FSA Finance / Revenue & Accounting* 	| Manages charging for inspection services. 	| Depends on accurate and timely data for charging.<br>Contributes to the FSA relationship with FBOs. 	|
-
-### Research Schedule
+| d | e 	| f 	
 
 * Week 3 - Dairy Inspectors
 * Week 4 - Unannounced Inspectors
