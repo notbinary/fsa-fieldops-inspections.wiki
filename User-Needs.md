@@ -1,19 +1,21 @@
 ## User Segments
 
-- [ ] Summarise priority user role groups identified for research, based on [stakeholder mapping](users-and-stakeholder#user-segments).
+A recap of priority user segments identified for research, based on [stakeholder mapping](users-and-stakeholder#user-segments).
 
 [![User Segments](uploads/user-segments.jpg)](uploads/user-segments.jpg)
 
 ## Personas
-Data collected through <interviews and other research methods> was used to compile representative [user personas](user-research#about-personas). 
 
-These capture essential information about these users, their roles, skills, needs, goals, and specific pain points in the <key service user role>.
+These capture essential information about these users, their roles, skills, needs, goals, and specific pain points in the course of performing their roles.
+
+Data was collected through 15 user interviews and 2 site visits was used to compile representative [user personas](user-research#about-personas). 
+
+The Persona grid below contains summary User Needs. 
+
+Comprehensive User Needs and goals for primary segment user personas are outlined below.
 
 [![User Personas](uploads/Personas_-_FOI.jpg)](uploads/Personas_-_FOI.jpg)
 
-The Persona map above contains summary User Needs. 
-
-Comprehensive User Needs and goals for primary segment user personas are outlined below.
 
 ## User Needs
 User needs are expressed in the following format; 
