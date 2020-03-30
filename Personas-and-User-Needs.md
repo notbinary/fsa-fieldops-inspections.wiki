@@ -47,7 +47,6 @@ _Common needs to all inspectors_
 ## As a Dairy Hygiene Inspector (DHI) I need:
 
 
-
 *   View upcoming inspections due by Dairy regional boundaries OR Meat inspections clusters, so that I can identify upcoming inspection work that applies to me, without having to make geographical conversions.
 *   Easily manage the correct priority of visits from one tool, so that I don’t have to check in multiple places (email, RCDM tracker) to identify the most urgent inspections. 
 *   Tools that help me efficiently cluster adjacent upcoming inspection targets so that I travel efficiently and save time and money driving long distances from home.
@@ -60,8 +59,6 @@ _Common needs to all inspectors_
 
 ## As a Unannounced Inspector - Meat (UAI) I need:
 
-
-
 *   An efficient, transparent communication mechanism between me, the FVC, UAI lead and my ITL, so that I can effectively manage demands on my time and my leaders can see my workload.
 *   To be able to pick up allocated visits and schedule them quickly so that I can fit unannounced inspection work around my other day job efficiently.
 *   Streamlined access to complete prep materials all in one place so that I can quickly gain the background I need to focus my inspection without having to look in multiple locations or risk missing something.
@@ -73,8 +70,7 @@ _Common needs to all inspectors_
 *   Autonomy to author and complete inspection reports without needing FVC review OR smarter tooling to share a single live document with appropriate authorship controls, so that I save me and them time in back and forth corrections. 
 
 
-### As a Field Veterinary Coordinator I need:
-
+## As a Field Veterinary Coordinator I need:
 
 
 *   Closer working relationships and visibility with ITLs and UAI leads who share MHI/UAI resource, so that I can anticipate and avoid bottlenecks in capacity. 
@@ -97,11 +93,9 @@ _Common needs to all inspectors_
 *   (Lead WSI) Real time visibility of inspection progress and status of each FBO across regions and inspectors, so that I have accurate up to date information without requiring inspectors to compile monthly offline reports.
 
 
-## As a <span style="text-decoration:underline;"><span style="text-decoration:underline;">Lead</span> Inspector (Dairy / UAI / Wine)
+## As a Lead Inspector (Dairy / UAI / Wine)
 
 I need/want/expect:
-
-
 
 *   A centralised resource planning  that spans mine and other inspection services related to the FBO, so that I can be confident adjacent internal teams and external partners are working together efficiently.
 *   Time and focus to produce and maintain standardised guidance and training to inspectors so that inspection work remains effective, consistent and meets legislative requirements.
