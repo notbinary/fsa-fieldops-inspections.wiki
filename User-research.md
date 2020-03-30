@@ -13,22 +13,36 @@ Outputs include [personas](#about-personas) and user journey maps (highlighting 
 
 ### Identifying users
 
-- [ ] Summarise how users were identified and segments prioritised (User Research Lead)
+Core user groups were initially mapped in workshops with input from the Inspection Team Leaders.
+
+Those identified for research were selected on the basis of proximity to the day to day inspection work and significant influence over day to day operations:
+
+* Leads or Coordinators (at least 1 interview)
+* Primary Inspector (at least 4 interviews)
+* Secondary Inspector (e.g. assistant / part time) (at least 1 interview)
 
 ### Methods used
 
-- [ ] List research methods chosen and used for the discovery, including benefits and tradeoffs (User Research Lead)
+- 1 on 1 remote interviews with video screenshare
+- Site visit / shadowing
+
+The primary method was 1 on 1 remote interviews, as these would allow the most visibility into the pre and post inspection workflow and tooling from the home office context the tasks are performed in. Users were able to share their screen and walk us through the systems and tools they routinely navigate for a large chunk of the end to end inspection work.
+
+Site visits, as a secondary method, allowed us to observe in person the context and tools in use during the inspection itself. This provided an appreciation for the real world factors and pain points the inspector is having to navigate as they conduct inspections.
+
 - [ ] Link to research scripts and discussion guide (User Research Lead)
-
-*For example:*
-
-- 1 on 1 remote interviews
-- user surveys
-- observations
 
 ### Research Schedule
 
-- [ ] Outline schedule of research sessions (User Research Lead)
+Week 3 - Dairy Inspectors
+Week 4 - Unannounced Inspectors
+Week 5 - Wine Inspectors
+
+Discrete weeks for research were dedicated to each inspection strand.
+
+Each week began with research (Monday, Tuesday, Wednesday) followed by team synthesis sessions on Thursdays and documentation on Fridays.
+
+This was a conscious scheduling approach in order to achieve clear insights and conclusions without the distraction (and potential for contamination) of running the 3 strands in parallel. This provided clear thinking space and the opportunity to compare services coherently week to week.
 
 ## User consent
 
