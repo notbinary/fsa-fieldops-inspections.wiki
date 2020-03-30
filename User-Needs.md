@@ -10,7 +10,7 @@ These capture essential information about these users, their roles, needs, goals
 
 - [ ] List personas and sub-personas grouped user segment role, linking to persona sections below. (User Research Lead)
 
-Needs and goals for primary segment user personas are outlined below. Additional user segments are detailed separately, along with [further elaboration](personas) on primary segments.
+Needs and goals for primary segment user personas are outlined below.
 
 ## Persona 1
 
@@ -19,23 +19,17 @@ Needs and goals for primary segment user personas are outlined below. Additional
 - [ ] List needs and goals for each persona, grouped by key user journey stage or outcome. (User Research Lead)
 
 
-
-## Persona #
-
-- [ ] Summary of persona, context and goal (User Research Lead)
-- [ ] Add persona map image  (User Research Lead)
-- [ ] List needs and goals for each persona, grouped by key user journey stage or outcome. (User Research Lead)
-
-
 ## User Needs
-User needs are expressed in the following format, they aim to illustrate the underlying goal of the persona as opposed to prescriptive solutions, since the same need might be met in a variety of ways. 
+User needs are expressed in the following format; 
 
-As a… [which type of user has this need?]
-I need/want/expect to… [what does the user want to do?]
-So that… [why does the user want to do this?]
+* As a… [which type of user has this need?]
+* I need/want/expect to… [what does the user want to do?]
+* So that… [why does the user want to do this?]
 Optionally:
-When… [what triggers the user’s need?]
-Because… [is the user constrained by any circumstances?]
+* When… [what triggers the user’s need?]
+* Because… [is the user constrained by any circumstances?]
+
+They aim to illustrate the underlying goals of the persona, with illustrative, as opposed to prescriptive solutions, since the same need might be met in a variety of ways. 
 
 ## As an Inspector I need:
 _Common needs to all inspectors_
