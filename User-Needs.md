@@ -5,6 +5,8 @@
 ## Personas
 
 [![User Personas](uploads/user-segments.jpg)](uploads/user-segments.jpg)
+test
+[![Uploaded file](uploads/Personas_-_FOI.jpg)](uploads/Personas_-_FOI.jpg)
 
 Data collected through <interviews and other research methods> was used to compile representative [user personas](user-research#about-personas). 
 
