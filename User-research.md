@@ -30,13 +30,13 @@ The primary method was 1 on 1 remote interviews, as these would allow the most v
 
 Site visits, as a secondary method, allowed us to observe in person the context and tools in use during the inspection itself. This provided an appreciation for the real world factors and pain points the inspector is having to navigate as they conduct inspections.
 
-- [ ] Link to research scripts and discussion guide (User Research Lead)
+A user research script used for remote interviews can be found here.
 
 ### Research Schedule
 
-Week 3 - Dairy Inspectors
-Week 4 - Unannounced Inspectors
-Week 5 - Wine Inspectors
+* Week 3 - Dairy Inspectors
+* Week 4 - Unannounced Inspectors
+* Week 5 - Wine Inspectors
 
 Discrete weeks for research were dedicated to each inspection strand.
 
@@ -46,8 +46,11 @@ This was a conscious scheduling approach in order to achieve clear insights and 
 
 ## User consent
 
-- [ ] Summary of research ethics postition and consent requirements (User Research Lead)
-- [ ] Link to consent form template (User Research Lead)
+Each user gave verbal consent for their remote interview to be recorded. It was agreed footage and comments were only to be shared within the immediate project team and that views or conclusions would be provided back to the FSA in aggregate anonymised form, so as to promote open and honest feedback. 
+
+Particular care was taken in reporting back our analysis due to the small total user groups, which may risk partial inferred attribution. 
+
+Copies of templates and forms supplied to us by interviewees that contained either their details or FBO sensitive data are similarly help on file by Not Binary, but may be redacted to preserve data privacy.
 
 ## About Personas
 
