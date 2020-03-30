@@ -7,7 +7,7 @@ User research is conducted to understand
 - Pain points and frustrations
 - Opportunities to improve the service
 
-Outputs include [personas](#about-personas) and user journey maps.
+Outputs include [personas](#about-personas) and user journey maps (highlighting core tasks, pain points and opportunities) and user needs.
 
 ## Research Methods
 
@@ -48,6 +48,21 @@ Design personas capture:
 Personas are intended as a design tool and reference point, to support and inform a user centric approach to solving key service challenges. By keeping the attributes of different audience groups visible and front of mind, the design and service team can ensure they remain focussed on end user realities and goals. 
 
 They inform and support reflective critique of work-in-progress (designs or builds).
-
 They should evolve as the project progresses and more is learned about each one and further sub-personas may emerge.
 
+
+## About User Needs
+
+User needs are expressed in the following format;
+
+As a… [which type of user has this need?]
+I need/want/expect to… [what does the user want to do?]
+So that… [why does the user want to do this?] 
+
+Ands Optionally:
+When… [what triggers the user’s need?]
+Because… [is the user constrained by any circumstances?]
+
+They aim to illustrate the underlying goals of the persona, with illustrative, as opposed to prescriptive solutions, since the same need might be met in a variety of ways.
+
+They should evolve as the project progresses and more is learned about underlying motivations e.g. in response to potential solutions in prototyping exercises.
