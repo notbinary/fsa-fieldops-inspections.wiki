@@ -23,7 +23,8 @@ User needs are expressed in the following format;
 * As a… [which type of user has this need?]
 * I need/want/expect to… [what does the user want to do?]
 * So that… [why does the user want to do this?]
-Optionally:
+
+And optionally:
 * When… [what triggers the user’s need?]
 * Because… [is the user constrained by any circumstances?]
 
@@ -93,9 +94,8 @@ _Common needs to all inspectors_
 *   (Lead WSI) Real time visibility of inspection progress and status of each FBO across regions and inspectors, so that I have accurate up to date information without requiring inspectors to compile monthly offline reports.
 
 
-## As a Lead Inspector (Dairy / UAI / Wine)
+## As a Lead Inspector (Dairy / UAI / Wine) I need
 
-I need/want/expect:
 
 *   A centralised resource planning  that spans mine and other inspection services related to the FBO, so that I can be confident adjacent internal teams and external partners are working together efficiently.
 *   Time and focus to produce and maintain standardised guidance and training to inspectors so that inspection work remains effective, consistent and meets legislative requirements.
