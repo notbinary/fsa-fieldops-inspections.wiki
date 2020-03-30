@@ -33,6 +33,7 @@
 
 * [Macro Framework](macro-comparison) 
 * [User Journeys](user-journeys-comparison)
+* [User Needs](user-needs)
 * [Tooling](Tooling-comparison)
   * [Dairy](dhi-process-and-task-flow)
   * [Meat](uai-process-and-task-flow)
