@@ -32,14 +32,13 @@ Site visits, as a secondary method, allowed us to observe in person the context 
 
 A user research script, or discussion guide, used for remote interviews can be found [here](uploads/User_Research_Script_-_Field_Ops_Inspections.pdf).
 
-### Target Quotas
+### Target Interview Quotas
+_From total identified audience_
 ![Uploaded file](uploads/Research_Targets_Quotas_and_Audience.png)
-| Dairy 	| UAI 	| Wine 	|
-|------------------------------------	|-------------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------	|
-| a | b | c 	|
-| d | e 	| f 	
 
-* Week 3 - Dairy Inspectors
+### Research Schedule
+
+* Week 3 - Dairy Hygiene Inspectors
 * Week 4 - Unannounced Inspectors
 * Week 5 - Wine Inspectors
 
