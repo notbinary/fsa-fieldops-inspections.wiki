@@ -12,7 +12,7 @@ Data was collected through 15 user interviews and 2 site visits was used to comp
 
 The Persona grid below contains summary User Needs. 
 
-Comprehensive User Needs and goals for primary segment user personas are outlined below.
+Comprehensive User Needs and goals for priority user segments are outlined below.
 
 [![User Personas](uploads/Personas_-_FOI.jpg)](uploads/Personas_-_FOI.jpg)
 
