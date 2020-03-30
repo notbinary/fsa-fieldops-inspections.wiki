@@ -30,7 +30,7 @@ The primary method was 1 on 1 remote interviews, as these would allow the most v
 
 Site visits, as a secondary method, allowed us to observe in person the context and tools in use during the inspection itself. This provided an appreciation for the real world factors and pain points the inspector is having to navigate as they conduct inspections.
 
-A user research script used for remote interviews can be found [here](uploads/User_Research_Script_-_Field_Ops_Inspections.pdf)
+A user research script, or discussion guide, used for remote interviews can be found [here](uploads/User_Research_Script_-_Field_Ops_Inspections.pdf)
 
 ### Research Schedule
 
