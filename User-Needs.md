@@ -27,9 +27,18 @@ Needs and goals for primary segment user personas are outlined below. Additional
 - [ ] List needs and goals for each persona, grouped by key user journey stage or outcome. (User Research Lead)
 
 
-## As an Inspector (common needs) I need:
+## User Needs
+User needs are expressed in the following format, they aim to illustrate the underlying goal of the persona as opposed to prescriptive solutions, since the same need might be met in a variety of ways. 
 
+As a… [which type of user has this need?]
+I need/want/expect to… [what does the user want to do?]
+So that… [why does the user want to do this?]
+Optionally:
+When… [what triggers the user’s need?]
+Because… [is the user constrained by any circumstances?]
 
+## As an Inspector I need:
+_Common needs to all inspectors_
 
 *   A single shared central planning and scheduling tool which integrates all triggers for inspections so that I can reduce time checking in multiple places and plan more efficient inspection schedules.
 *   A centralised record of the FBO, containing all information held against them from multiple inputs, so that I can save prep time looking for this information and reduce errors by omission.
