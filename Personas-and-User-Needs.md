@@ -18,7 +18,7 @@ Comprehensive User Needs and goals for priority user segments are outlined below
 
 
 ## User Needs
-User needs are expressed in the following format; 
+User needs are expressed in the following format: 
 
 * As a… [which type of user has this need?]
 * I need/want/expect to… [what does the user want to do?]
@@ -30,7 +30,7 @@ And optionally:
 
 They aim to illustrate the underlying goals of the persona, with illustrative, as opposed to prescriptive solutions, since the same need might be met in a variety of ways. 
 
-## As an Inspector I need:
+## As an <a name="inspector-needs">Inspector</a> I need:
 _Common needs to all inspectors_
 
 *   A single shared central planning and scheduling tool which integrates all triggers for inspections so that I can reduce time checking in multiple places and plan more efficient inspection schedules.
@@ -44,21 +44,20 @@ _Common needs to all inspectors_
 *   A way of tracking open and historic enforcements against each FBO and follow up activity triggers that speaks to the same single shared central planning and scheduling tool as routine inspections, so that public health risks are fully managed going forwards.
 *   A simple way to record inspection progress and effort (completed work, time, expenses), so that I save time on administrative tasks and my team leader has easy visibility of my activity. 
 
-
-## As a Dairy Hygiene Inspector (DHI) I need:
+## As a <a name="dhi-needs">Dairy Hygiene Inspector (DHI)</a> I need:
 
 
 *   View upcoming inspections due by Dairy regional boundaries OR Meat inspections clusters, so that I can identify upcoming inspection work that applies to me, without having to make geographical conversions.
 *   Easily manage the correct priority of visits from one tool, so that I don’t have to check in multiple places (email, RCDM tracker) to identify the most urgent inspections. 
 *   Tools that help me efficiently cluster adjacent upcoming inspection targets so that I travel efficiently and save time and money driving long distances from home.
-*   A means of recording inspections that improves on the accuracy and reliability of the annotto digi pen so that I save time correcting illegible handwriting later.
+*   A means of recording inspections that improves on the accuracy and reliability of the Anoto DigiPen so that I save time correcting illegible handwriting later.
 *   An integrated means of taking and storing photographic evidence against an inspection record, so that I don’t have to remember to take them and later upload and store them manually in appropriate locations.
 *   A means of producing the report ‘as you go’ so that the requirement for post inspection reporting goes down and turnaround for FBO is sped up.
 *   Easy to hand specific and accurate guidance and legislative materials in the field, so that I can show a farmer what requirement they have not met and how they can improve.
 *   A means of quickly or automatically locating relevant and up to date legislation content for inclusion in my enforcement report (DH1), so that I can save time on report turnaround and avoid errors.
 
 
-## As a Unannounced Inspector - Meat (UAI) I need:
+## As an <a name="uai-needs">Unannounced Inspector - Meat (UAI)</a> I need:
 
 *   An efficient, transparent communication mechanism between me, the FVC, UAI lead and my ITL, so that I can effectively manage demands on my time and my leaders can see my workload.
 *   To be able to pick up allocated visits and schedule them quickly so that I can fit unannounced inspection work around my other day job efficiently.
@@ -71,7 +70,7 @@ _Common needs to all inspectors_
 *   Autonomy to author and complete inspection reports without needing FVC review OR smarter tooling to share a single live document with appropriate authorship controls, so that I save me and them time in back and forth corrections. 
 
 
-## As a Field Veterinary Coordinator I need:
+## As a <a name="fvc-needs">Field Veterinary Coordinator (FVC)</a> I need:
 
 
 *   Closer working relationships and visibility with ITLs and UAI leads who share MHI/UAI resource, so that I can anticipate and avoid bottlenecks in capacity. 
@@ -81,7 +80,7 @@ _Common needs to all inspectors_
 *   A simplified report checking and sign off workflow, so that FBO’s receive enforcement letters in a timely manner and I save time for my other workloads.
 
 
-## As a Wine Standards Inspector (WSI) I need:
+## As a <a name="wsi-needs">Wine Standards Inspector (WSI)</a> I need:
 
 
 
@@ -89,12 +88,12 @@ _Common needs to all inspectors_
 *   A streamlined way to communicate with FBO re: scheduling their availability for inspection visits (e.g. diary/appointment manager) so that I can manage expectations around cancellation and avoid communication overheads.
 *   Preparatory field materials that are easily customisable based on the FBO type (trader vs. vineyard), so that I’m not spending as much time routinely compiling tailored paperwork packs before inspections.
 *   To be able to confidently signpost FBO’s to an accurate self service public repository of up to date information appropriate to their goal, so that I can reduce the volume or tailored one to one guidance I must provide.
-*   An easy way to scale enforcement materials that may apply very similarly to a large number of FBO’s so that I don’t spend hours compiling individual notices (e.g.following a bonded warehouse inspection.)
+*   An easy way to scale enforcement materials that may apply very similarly to a large number of FBOs so that I don’t spend hours compiling individual notices (eg, following a bonded warehouse inspection.)
 *   To only have to log my time and expenses once in one system that speaks to others, so that I can save time on low value administrative tasks.
 *   (Lead WSI) Real time visibility of inspection progress and status of each FBO across regions and inspectors, so that I have accurate up to date information without requiring inspectors to compile monthly offline reports.
 
 
-## As a Lead Inspector (Dairy / UAI / Wine) I need:
+## As a <a name="lead-needs">Lead Inspector (Dairy / UAI / Wine)</a> I need:
 
 
 *   A centralised resource planning  that spans mine and other inspection services related to the FBO, so that I can be confident adjacent internal teams and external partners are working together efficiently.

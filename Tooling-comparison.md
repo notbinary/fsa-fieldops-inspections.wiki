@@ -1,10 +1,10 @@
 This is a full tooling comparison for inspections. It compares across the three areas of inspection, showing shows the comparison of tools across each of the three areas of inspections. Each row contains a comparable tool used to accomplish the same task. Similarities are shown in the bold and italicised cells. We have discovered a common pattern in the tasks and steps involved across each of the three inspection services.
 
-A spreadsheet version can be found on the [Google Drive](https://drive.google.com/open?id=16U8JynwU5er5o9Mx0qASY2Vy305L8GFmasXK-xcyJfY)
+A spreadsheet version can be found on the [Google Drive](https://drive.google.com/open?id=16U8JynwU5er5o9Mx0qASY2Vy305L8GFmasXK-xcyJfY).
 
 ## How to use
 
-The "Stage of inspection" column is the high level inspection process. These can be found throughout the [user journeys](../user-journeys-comparison) and the [service blueprint](../service-blueprint) and are made up of:
+The "Stage of inspection" column is the high level inspection process. These can be found throughout the [user journeys](user-journeys-comparison) and the [service blueprint](service-blueprint) and are made up of:
 1. Plan
 2. Schedule
 3. Prepare
@@ -12,7 +12,7 @@ The "Stage of inspection" column is the high level inspection process. These can
 5. Report
 - Additionally operations which sits alongside of the inspection process by a user
 
-The "Job to be done" column holds the steps within each stage. E.g. during the **schedule** stage, the user will assign an inspection to themselves, check for any nearby FBOs and carry out some form of route planning. All of these granualar steps are common across all three types of inspection.
+The "Job to be done" column holds the steps within each stage. For example,  during the **schedule** stage, the user will assign an inspection to themselves, check for any nearby FBOs and carry out some form of route planning. All of these granular steps are common across all three types of inspection.
 
 
 
@@ -61,7 +61,7 @@ The "Job to be done" column holds the steps within each stage. E.g. during the *
 |                     |                             |                                               | Stored in SharePoint folder for the FBO                  | Timestamp Camera Free                                    |
 |                     |                             | **_Saves to OneDrive automatically_**               | **_Saves to OneDrive automatically_**                          | **_Saves to OneDrive automatically_**                          |
 | **Report**              |                             |                                               |                                                          |                                                          |
-|                     | **_Write-up_**                    | Inspection report                             | Chronos (infringments)                                   | MS Access                                                |
+|                     | **_Write-up_**                    | Inspection report                             | Chronos (infringements)                                  | MS Access                                                |
 |                     |                             | Anoto Cloud/amend and check DH1               | FSA Notebook                                             |                                                          |
 |                     |                             |                                               | K2 (UAI) (Inspection Report)                             |                                                          |
 | **Follow-up**       |                             |                                               |                                                          |                                                          |
@@ -74,7 +74,7 @@ The "Job to be done" column holds the steps within each stage. E.g. during the *
 | **Operations**          |                             |                                               |                                                          |                                                          |
 |                     | **_Progress updates_**            | Excel (Local visit progress spreadsheet)      | K2 system (UAI)                                          | Excel (progress visit sheet)                             |
 |                     |                             | PowerBI (Inspection rates)                  |                                                          |                                                          |
-|                     | **_Guidance/goverance updating_** | **_MoC updates_**                                   | **_MoC updates_**                                              | **_MoC updates_**                                              |
+|                     | **_Guidance/governance updating_** | **_MoC updates_**                                   | **_MoC updates_**                                              | **_MoC updates_**                                              |
 |                     |                             |                                               |                                                          | FSA guidance website                                     |
 |                     |                             |                                               |                                                          | Wine Standards Inbox                                     |
 |                     | **_Timesheets/expenses_**         |                                               | Timesheets                                               | MS Access > Activity tab                                 |
