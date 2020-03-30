@@ -71,7 +71,8 @@ You’ll see the user journey flow spans the full cycle of the inspection work f
 
 
 
-*   Those arriving from field ops roles require clear and streamlined tech, but adapt to a flawed suite. Those with more office experience develop proliferate personal workarounds.
+*   Those arriving from field ops roles require clear and streamlined tech, but adapt to a flawed suite. 
+* Those with more office experience develop proliferate personal workarounds.
 *   Approach to data storage and handling requires training to protect data integrity.
 
 ## Recurring Observations
