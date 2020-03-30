@@ -94,7 +94,7 @@ _Common needs to all inspectors_
 *   (Lead WSI) Real time visibility of inspection progress and status of each FBO across regions and inspectors, so that I have accurate up to date information without requiring inspectors to compile monthly offline reports.
 
 
-## As a Lead Inspector (Dairy / UAI / Wine) I need
+## As a Lead Inspector (Dairy / UAI / Wine) I need:
 
 
 *   A centralised resource planning  that spans mine and other inspection services related to the FBO, so that I can be confident adjacent internal teams and external partners are working together efficiently.
