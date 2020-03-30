@@ -95,6 +95,6 @@ The user segments identified for this discovery cover the roles and/or teams inv
 
 These user roles span planning, scheduling and preparing for inspections, conducting them, issuing enforcements and reporting on visits. They also encompass technical or team leadership and coordination.
   
-These are the main candidates for user research. [Personas](user-research#about-personas) for priority user segments are elaborated with [user needs](user-needs). 
+These are the main candidates for user research. [Personas](user-needs)for priority user segments are elaborated with [user needs](user-needs). 
 
 [![User segments](uploads/user-segments.jpg)](uploads/user-segments.jpg)
