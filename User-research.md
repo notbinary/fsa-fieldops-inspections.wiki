@@ -7,7 +7,7 @@ User research is conducted to understand
 - Pain points and frustrations
 - Opportunities to improve the service
 
-Outputs include [personas](#about-personas) and user journey maps (highlighting core tasks, pain points and opportunities) and user needs.
+Outputs include [personas](#about-personas) and user journey maps (highlighting core tasks, pain points and opportunities) and [user needs](#about-user-needs).
 
 ## Research Methods
 
@@ -30,7 +30,7 @@ The primary method was 1 on 1 remote interviews, as these would allow the most v
 
 Site visits, as a secondary method, allowed us to observe in person the context and tools in use during the inspection itself. This provided an appreciation for the real world factors and pain points the inspector is having to navigate as they conduct inspections.
 
-A user research script, or discussion guide, used for remote interviews can be found [here](uploads/User_Research_Script_-_Field_Ops_Inspections.pdf)
+A user research script, or discussion guide, used for remote interviews can be found [here](uploads/User_Research_Script_-_Field_Ops_Inspections.pdf).
 
 ### Target Quotas
 
@@ -86,13 +86,13 @@ They should evolve as the project progresses and more is learned about each one 
 
 User needs are expressed in the following format;
 
-As a… [which type of user has this need?]
-I need/want/expect to… [what does the user want to do?]
-So that… [why does the user want to do this?] 
+- As a … [which type of user has this need?]
+- I need/want/expect to … [what does the user want to do?]
+- So that … [why does the user want to do this?] 
 
 Ands Optionally:
-When… [what triggers the user’s need?]
-Because… [is the user constrained by any circumstances?]
+- When … [what triggers the user’s need?]
+- Because … [is the user constrained by any circumstances?]
 
 They aim to illustrate the underlying goals of the persona, with illustrative, as opposed to prescriptive solutions, since the same need might be met in a variety of ways.
 
